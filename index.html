@@ -1,0 +1,4332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PAMO - The Tribal Crafts. Handmade pottery, bamboo, wood, jute, Lakkey and Buddhu art from tribal artisans, delivered directly to you.">
+<link rel="icon" href="PAMO Tribal Crafts Emblem(1).png">
+
+<title>PAMO | The Tribal Crafts</title>
+
+<style>
+
+/* =========================
+   1. GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --brown: #65391F;
+    --dark-brown: #512B17;
+    --terracotta: #9A4F2B;
+    --cream: #FFF0D9;
+    --beige: #E8D1B5;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: var(--brown);
+    overflow-x: hidden;
+    background: #FFF8EC;
+}
+
+.homepage {
+    min-height: 100vh;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(rgba(255, 248, 236, 0.64), rgba(255, 248, 236, 0.64)),
+        url("Earthy Tribal Folk Art Website Background(2).png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* =========================
+   2. TOP TAGLINE
+========================= */
+
+.tagline {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 18px 0 12px;
+    position: relative;
+    z-index: 2;
+    background: var(--terracotta);
+    border-bottom: 2px solid var(--brown);
+}
+
+.tagline::before,
+.tagline::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: #FFF8EC;
+}
+
+.tagline p {
+    font-size: clamp(15px, 2vw, 26px);
+    font-weight: bold;
+    font-style: italic;
+    color: #FFF8EC;
+    text-align: center;
+}
+
+/* =========================
+   3. HEADER
+========================= */
+
+.header {
+    display: grid;
+    grid-template-columns: 260px 1fr auto;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 3%;
+    position: relative;
+    z-index: 5;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 200px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+}
+
+/* =========================
+   4. NAVIGATION
+========================= */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: var(--brown);
+    font-size: clamp(15px, 1.7vw, 22px);
+    font-weight: bold;
+    padding: 8px 22px;
+    border-right: 1px solid #997457;
+    transition: 0.3s;
+}
+
+.navigation a:last-child {
+    border-right: none;
+}
+
+.navigation a:hover {
+    color: var(--terracotta);
+}
+
+/* =========================
+   5. HEADER ICONS
+========================= */
+
+.header-icons {
+    display: flex;
+    align-items: center;
+}
+
+.icon-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 76px;
+    padding: 5px 10px;
+    color: var(--brown);
+    background: transparent;
+    border: none;
+    border-right: 1px solid #997457;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.icon-link:last-child {
+    border-right: none;
+}
+
+.icon-link svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.icon-link:hover {
+    color: var(--terracotta);
+}
+
+/* =========================
+   6. SEARCH FIELD
+========================= */
+
+.search-box {
+    display: none;
+    position: relative;
+    z-index: 5;
+    text-align: right;
+    padding: 5px 4%;
+}
+
+.search-box.show {
+    display: block;
+}
+
+.search-box input {
+    width: 260px;
+    padding: 12px;
+    border: 1px solid var(--brown);
+    border-radius: 5px;
+    background: var(--cream);
+    font-size: 15px;
+    outline: none;
+}
+
+/* =========================
+   7. HERO SECTION
+========================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 35px;
+    min-height: 540px;
+    padding: 25px 3% 100px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content h2 {
+    color: var(--dark-brown);
+    font-size: clamp(36px, 4vw, 58px);
+    font-weight: bold;
+    line-height: 1.18;
+    text-shadow: none;
+    margin-bottom: 20px;
+}
+
+.heading-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 20px auto;
+    color: var(--brown);
+}
+
+.heading-decoration span {
+    width: 70px;
+    height: 2px;
+    background: var(--brown);
+}
+
+.heading-decoration b {
+    font-size: 25px;
+}
+
+.description {
+    font-size: clamp(18px, 2vw, 26px);
+    line-height: 1.5;
+    font-style: italic;
+    font-weight: bold;
+    color: var(--dark-brown);
+    margin-bottom: 32px;
+}
+
+.discover-btn {
+    display: inline-block;
+    padding: 16px 36px;
+    background: var(--terracotta);
+    color: white;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.discover-btn:hover {
+    background: var(--dark-brown);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   10. IMAGE SLIDER
+========================= */
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 240, 217, 0.65);
+    border: 2px solid var(--brown);
+    border-radius: 17px;
+    overflow: hidden;
+}
+
+.slider-viewport {
+    overflow: hidden;
+    border-radius: 9px;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.7s ease;
+}
+
+.slide {
+    flex: 0 0 100%;
+    height: 346px;
+    padding: 5px;
+}
+
+.slide-inner {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 9px;
+    background: rgba(229, 205, 177, 0.85);
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: var(--terracotta);
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 3;
+    transition: 0.3s;
+}
+
+.slider-arrow:hover {
+    background: var(--dark-brown);
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    padding: 17px 0 4px;
+}
+
+.dot {
+    width: 17px;
+    height: 17px;
+    border: none;
+    border-radius: 50%;
+    background: #D8BFA3;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: var(--brown);
+}
+
+/* =====================================================
+   14. VIDEO PAGE (SECOND PAGE)
+===================================================== */
+
+.video-page {
+    height: 100vh;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    overflow: hidden;
+    background: #FFF8EC;
+}
+
+.video-box,
+.video-desc {
+    height: 78%;
+    padding: 12px;
+    background: rgba(255, 240, 217, 0.65);
+    border: 2px solid var(--brown);
+    border-radius: 17px;
+    overflow: hidden;
+    position: relative;
+}
+
+.video-box  { width: 60%; }
+.video-desc { width: 30%; }
+
+.video-frame {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 9px;
+    overflow: hidden;
+    background: rgba(229, 205, 177, 0.85);
+}
+
+.video-frame video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: filter 0.25s ease;
+}
+
+.video-frame video.q-480 { filter: blur(0.4px); }
+.video-frame video.q-360 { filter: blur(0.9px); }
+
+.video-bottom-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 26px 14px 12px;
+    background: linear-gradient(to top, rgba(45, 22, 10, 0.78), rgba(45, 22, 10, 0.35) 60%, transparent);
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.seek-wrap {
+    width: 100%;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+}
+
+.seek-bar {
+    position: relative;
+    width: 100%;
+    height: 5px;
+    background: rgba(255, 240, 217, 0.42);
+    border-radius: 99px;
+    transition: height 0.15s ease;
+}
+
+.seek-wrap:hover .seek-bar,
+.seek-wrap.dragging .seek-bar {
+    height: 8px;
+}
+
+.seek-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0%;
+    background: var(--terracotta);
+    border-radius: 99px;
+    pointer-events: none;
+}
+
+.seek-thumb {
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--cream);
+    border: 2.5px solid var(--terracotta);
+    transform: translate(-50%, -50%) scale(0.85);
+    transition: transform 0.15s ease;
+    pointer-events: none;
+}
+
+.seek-wrap:hover .seek-thumb,
+.seek-wrap.dragging .seek-thumb {
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+.controls-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.controls-left,
+.controls-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mute-btn {
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: var(--terracotta);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.mute-btn:hover { background: var(--dark-brown); }
+
+.mute-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.mute-btn .icon-on { display: none; }
+.mute-btn.sound-on .icon-on  { display: block; }
+.mute-btn.sound-on .icon-off { display: none; }
+
+.video-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ctrl-btn {
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: var(--terracotta);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.ctrl-btn:hover { background: var(--dark-brown); }
+.ctrl-btn:active { transform: scale(0.92); }
+
+.ctrl-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.ctrl-btn .icon-pause { display: none; }
+.ctrl-btn.is-playing .icon-pause { display: block; }
+.ctrl-btn.is-playing .icon-play  { display: none; }
+
+.time-display {
+    color: #FFF8EC;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+.quality-box { position: relative; }
+
+.quality-btn {
+    height: 38px;
+    padding: 0 13px;
+    border: 1.5px solid #FFF8EC;
+    border-radius: 20px;
+    background: var(--terracotta);
+    color: #FFF8EC;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: 0.25s;
+}
+
+.quality-btn:hover { background: var(--dark-brown); }
+
+.quality-menu {
+    position: absolute;
+    right: 0;
+    bottom: 46px;
+    min-width: 110px;
+    background: var(--cream);
+    border: 2px solid var(--brown);
+    border-radius: 10px;
+    padding: 4px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    z-index: 5;
+}
+
+.quality-menu.open { display: flex; }
+
+.quality-option {
+    border: none;
+    background: transparent;
+    color: var(--dark-brown);
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 7px 10px;
+    text-align: left;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.quality-option:hover { background: var(--beige); }
+.quality-option.active {
+    background: var(--terracotta);
+    color: #FFF8EC;
+}
+
+.desc-viewport {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 9px;
+    -webkit-mask-image: linear-gradient(transparent, #000 10%, #000 90%, transparent);
+            mask-image: linear-gradient(transparent, #000 10%, #000 90%, transparent);
+}
+
+.desc-track {
+    text-align: center;
+    padding: 0 14px;
+    animation: descScroll 7s linear infinite;
+}
+
+.desc-viewport:hover .desc-track {
+    animation-play-state: paused;
+}
+
+.desc-copy { padding-bottom: 40px; }
+
+@keyframes descScroll {
+    from { transform: translateY(0); }
+    to   { transform: translateY(var(--desc-end, -100%)); }
+}
+
+.desc-track h3 {
+    color: var(--dark-brown);
+    font-style: italic;
+    font-size: clamp(22px, 2.2vw, 32px);
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.desc-track .heading-decoration { margin: 10px auto; }
+
+.desc-track p {
+    color: var(--dark-brown);
+    font-size: clamp(16px, 1.4vw, 21px);
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.55;
+    margin-bottom: 14px;
+}
+
+/* =====================================================
+   15. THIRD PAGE: ALL COLLECTIONS (MATCHING 2ND PAGE)
+===================================================== */
+
+.collections-page {
+    min-height: 100vh;
+    padding: 60px 6% 80px;
+    background: #FFF8EC;
+    border-top: 2px solid rgba(101, 57, 31, 0.25);
+}
+
+.collections-header {
+    max-width: 1120px;
+    margin: 0 auto 38px;
+}
+
+.collections-title {
+    color: var(--dark-brown);
+    font-size: clamp(30px, 3.2vw, 44px);
+    font-weight: bold;
+    font-style: italic;
+    display: inline-block;
+    border-bottom: 3px solid var(--terracotta);
+    padding-bottom: 6px;
+    margin-bottom: 24px;
+}
+
+/* Category Filter Pills (1st Raw Drawing) */
+.collection-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 18px;
+    align-items: center;
+}
+
+.collection-pill {
+    padding: 10px 24px;
+    border: 2px solid var(--brown);
+    border-radius: 999px;
+    background: rgba(255, 240, 217, 0.75);
+    color: var(--dark-brown);
+    font-family: Georgia, serif;
+    font-size: clamp(15px, 1.4vw, 19px);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.collection-pill:hover {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    color: #FFF8EC;
+    transform: translateY(-2px);
+}
+
+/* 2-Column Category Grid (1st & 2nd Raw Drawings) */
+.collections-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 34px 44px;
+}
+
+.collection-card {
+    padding: 14px;
+    background: rgba(255, 240, 217, 0.65);
+    border: 2px solid var(--brown);
+    border-radius: 17px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.collection-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(81, 43, 23, 0.14);
+}
+
+.collection-img-box {
+    width: 100%;
+    height: 310px;
+    border-radius: 10px;
+    border: 1.5px solid var(--brown);
+    overflow: hidden;
+    background: rgba(229, 205, 177, 0.85);
+    position: relative;
+}
+
+.collection-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.collection-card:hover .collection-img-box img {
+    transform: scale(1.04);
+}
+
+.collection-card-footer {
+    padding: 16px 8px 6px;
+}
+
+.collection-name {
+    display: inline-block;
+    color: var(--dark-brown);
+    font-size: clamp(22px, 2vw, 28px);
+    font-weight: bold;
+    border-bottom: 2px solid var(--brown);
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+}
+
+.collection-view-all {
+    display: block;
+    color: var(--terracotta);
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    margin-top: 4px;
+}
+
+.collection-card:hover .collection-view-all {
+    color: var(--dark-brown);
+}
+
+/* =====================================================
+   16. SEPARATE CATEGORY PAGES (POTTERY, BAMBOO, WOOD, JUTE, BUDDHU, LAKKEY)
+===================================================== */
+
+.category-view {
+    display: none;
+    min-height: 100vh;
+    background: #FFF8EC;
+    padding: 36px 5% 80px;
+}
+
+.category-view.active {
+    display: block;
+}
+
+.cat-topbar {
+    max-width: 1240px;
+    margin: 0 auto 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--brown);
+}
+
+.back-collections-btn {
+    padding: 11px 24px;
+    border: 2px solid var(--brown);
+    border-radius: 30px;
+    background: var(--terracotta);
+    color: #FFF8EC;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.back-collections-btn:hover {
+    background: var(--dark-brown);
+}
+
+.cat-title-wrap {
+    text-align: center;
+    flex: 1;
+}
+
+.cat-title-wrap h2 {
+    color: var(--dark-brown);
+    font-size: clamp(28px, 3vw, 42px);
+    font-style: italic;
+}
+
+.cat-title-wrap p {
+    color: var(--brown);
+    font-size: 15px;
+    font-style: italic;
+    margin-top: 4px;
+}
+
+.cat-switcher {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    max-width: 1240px;
+    margin: 0 auto 32px;
+}
+
+.cat-switch-btn {
+    padding: 7px 16px;
+    border: 1.5px solid var(--brown);
+    border-radius: 20px;
+    background: rgba(255, 240, 217, 0.75);
+    color: var(--dark-brown);
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cat-switch-btn.active,
+.cat-switch-btn:hover {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    color: #FFF8EC;
+}
+
+/* Myntra-style Product Cards Grid */
+.products-grid {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+    gap: 28px;
+}
+
+.product-card {
+    background: rgba(255, 240, 217, 0.65);
+    border: 2px solid var(--brown);
+    border-radius: 16px;
+    padding: 11px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(81, 43, 23, 0.14);
+}
+
+.product-media {
+    position: relative;
+    width: 100%;
+    height: 290px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(229, 205, 177, 0.85);
+    border: 1px solid rgba(101, 57, 31, 0.35);
+    cursor: pointer;
+}
+
+.product-slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.35s ease;
+}
+
+.product-slides img,
+.product-slides video {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Wishlist Heart Icon (Top-Right like Myntra) */
+.wish-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1.5px solid var(--brown);
+    background: rgba(255, 248, 236, 0.92);
+    color: var(--brown);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 3;
+    transition: 0.2s;
+}
+
+.wish-btn:hover {
+    transform: scale(1.08);
+}
+
+.wish-btn svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.wish-btn.wished {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    color: #FFF8EC;
+}
+
+.wish-btn.wished svg {
+    fill: #FFF8EC;
+}
+
+/* 5-Star Rating Pill (Bottom-Left on Image like Myntra) */
+.rating-badge {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(255, 248, 236, 0.94);
+    border: 1px solid var(--brown);
+    color: var(--dark-brown);
+    font-size: 12.5px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    z-index: 2;
+}
+
+.rating-badge .star {
+    color: var(--terracotta);
+    font-size: 14px;
+}
+
+/* Slide Arrows & Dots for 2-slide cards */
+.mini-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(154, 79, 43, 0.88);
+    color: #FFF8EC;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mini-arrow:hover {
+    background: var(--dark-brown);
+}
+
+.mini-prev { left: 8px; }
+.mini-next { right: 8px; }
+
+.mini-dots {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+    z-index: 3;
+    background: rgba(81, 43, 23, 0.55);
+    padding: 4px 7px;
+    border-radius: 10px;
+}
+
+.mini-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgba(255, 248, 236, 0.55);
+}
+
+.mini-dot.active {
+    background: #FFF8EC;
+}
+
+.product-info {
+    padding: 12px 4px 4px;
+}
+
+.product-brand {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--terracotta);
+    text-transform: uppercase;
+    margin-bottom: 3px;
+}
+
+.product-name {
+    color: var(--dark-brown);
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.product-sub {
+    color: var(--brown);
+    font-size: 13px;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.product-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.product-price {
+    color: var(--dark-brown);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.product-stars-text {
+    color: var(--terracotta);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* =====================================================
+   17. FULLSCREEN LIGHTBOX MODAL (FIT TO SCREEN)
+===================================================== */
+
+.lightbox-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(45, 22, 10, 0.92);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.lightbox-modal.open {
+    display: flex;
+}
+
+.lightbox-content {
+    position: relative;
+    max-width: 92vw;
+    max-height: 92vh;
+    background: var(--cream);
+    border: 2px solid var(--brown);
+    border-radius: 16px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lightbox-media-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox-media-wrap img,
+.lightbox-media-wrap video {
+    max-width: 84vw;
+    max-height: 75vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+    background: #2d160a;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--cream);
+    background: var(--terracotta);
+    color: #FFF8EC;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 4;
+}
+
+.lightbox-close:hover {
+    background: var(--dark-brown);
+}
+
+.lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: none;
+    background: var(--terracotta);
+    color: #FFF8EC;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 3;
+}
+
+.lightbox-nav:hover {
+    background: var(--dark-brown);
+}
+
+.lb-prev { left: 10px; }
+.lb-next { right: 10px; }
+
+.lightbox-caption {
+    margin-top: 12px;
+    text-align: center;
+    color: var(--dark-brown);
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.lightbox-caption span {
+    color: var(--terracotta);
+    margin-left: 10px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1100px) {
+    .header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 15px;
+    }
+    .hero {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 750px) {
+    .tagline { gap: 8px; }
+    .header {
+        display: flex;
+        flex-direction: column;
+    }
+    .logo img {
+        width: 200px;
+        height: 130px;
+    }
+    .navigation { flex-wrap: wrap; }
+    .navigation a {
+        padding: 8px 12px;
+        font-size: 15px;
+    }
+    .header-icons { justify-content: center; }
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 20px 3% 100px;
+    }
+    .slide { height: 250px; }
+    .video-page { flex-direction: column; }
+    .video-box, .video-desc { width: 90%; }
+    .video-box  { height: 52%; }
+    .video-desc { height: 30%; }
+    .collections-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+    .collection-img-box {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo img {
+        width: 175px;
+        height: 115px;
+    }
+    .navigation { gap: 5px; }
+    .navigation a {
+        font-size: 13px;
+        padding: 6px 8px;
+    }
+    .icon-link {
+        min-width: 65px;
+        padding: 5px;
+        font-size: 12px;
+    }
+    .icon-link svg {
+        width: 27px;
+        height: 27px;
+    }
+    .hero-content { padding: 5px; }
+    .hero-content h2 { font-size: 34px; }
+    .description { font-size: 18px; }
+    .discover-btn {
+        font-size: 18px;
+        padding: 14px 25px;
+    }
+    .slide { height: 210px; }
+    .slider-arrow {
+        width: 38px;
+        height: 38px;
+        font-size: 24px;
+    }
+}
+
+
+/* =========================
+   PART 1: SHOP DROPDOWN, SEARCH SUGGESTIONS, VIDEO BUTTONS
+========================= */
+.nav-shop { position: relative; display: flex; }
+.navigation .nav-shop > a { border-right: 1px solid #997457; }
+.shop-menu {
+    display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+    min-width: 200px; padding: 8px; background: #FFF8EC; border: 2px solid var(--brown);
+    border-radius: 12px; box-shadow: 0 10px 24px rgba(81,43,23,.18); z-index: 30;
+}
+.shop-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
+.nav-shop:hover .shop-menu, .nav-shop:focus-within .shop-menu { display: block; }
+.shop-menu button {
+    display: block; width: 100%; padding: 10px 16px; border: none; border-radius: 8px;
+    background: transparent; color: var(--dark-brown); font: bold 16px Georgia, serif;
+    text-align: left; cursor: pointer; transition: 0.2s;
+}
+.shop-menu button:hover { background: var(--terracotta); color: #fff; }
+
+.slide[data-open-cat] { cursor: pointer; }
+
+.search-wrap { position: relative; display: inline-block; }
+.search-suggest {
+    display: none; position: absolute; right: 0; top: calc(100% + 6px); width: 340px; max-width: 92vw;
+    max-height: 340px; overflow-y: auto; text-align: left; padding: 6px; background: #FFF8EC;
+    border: 2px solid var(--brown); border-radius: 12px; box-shadow: 0 10px 24px rgba(81,43,23,.2); z-index: 40;
+}
+.search-suggest.open { display: block; }
+.search-suggest button {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%;
+    padding: 9px 12px; border: none; border-radius: 8px; background: transparent;
+    color: var(--dark-brown); font: 15px Georgia, serif; text-align: left; cursor: pointer;
+}
+.search-suggest button:hover { background: var(--beige); }
+.search-suggest .sg-cat { font-weight: bold; font-size: 16px; background: var(--cream); }
+.search-suggest .sg-cat small { font-weight: normal; color: var(--terracotta); }
+.search-suggest .sg-item { padding-left: 24px; }
+.search-suggest .sg-item span { font-size: 13px; color: var(--terracotta); white-space: nowrap; }
+.sg-label, .sg-empty { padding: 8px 12px; font-size: 13px; font-style: italic; color: var(--terracotta); }
+.product-card.hl { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+
+.center-btn {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 76px; height: 76px;
+    border: none; border-radius: 50%; background: rgba(154,79,43,.88); color: #fff; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; z-index: 2;
+    transition: opacity .25s, background .3s;
+}
+.center-btn:hover { background: var(--dark-brown); }
+.center-btn svg { width: 34px; height: 34px; fill: currentColor; }
+.center-btn .icon-pause { display: none; }
+.center-btn.is-playing .icon-pause { display: block; }
+.center-btn.is-playing .icon-play { display: none; }
+.center-btn.is-playing { opacity: 0; }
+.video-frame:hover .center-btn.is-playing { opacity: .85; }
+
+#fs-btn .icon-compress { display: none; }
+#fs-btn.is-full .icon-expand { display: none; }
+#fs-btn.is-full .icon-compress { display: block; }
+.video-frame:fullscreen { border-radius: 0; background: #000; }
+.video-frame:fullscreen video { object-fit: contain; }
+.video-frame:-webkit-full-screen { border-radius: 0; background: #000; }
+.video-frame:-webkit-full-screen video { object-fit: contain; }
+
+@media (max-width: 750px) { .center-btn { width: 60px; height: 60px; } }
+
+/* =====================================================
+   SHOP EXTRAS: HOME / WISHLIST / CART / PRODUCT / CHECKOUT
+   (PART 1 - paste at the end of the style block, just before the closing style tag)
+===================================================== */
+
+.icon-link { position: relative; }
+.nav-badge {
+    position: absolute; top: 0; right: 12px; min-width: 19px; height: 19px; padding: 0 5px;
+    border-radius: 10px; background: var(--terracotta); color: #FFF8EC;
+    font: bold 12px/19px Georgia, serif; text-align: center; border: 1.5px solid #FFF8EC;
+}
+.nav-badge.zero { display: none; }
+
+.tb-left, .tb-right { display: flex; align-items: center; gap: 12px; }
+.tb-icon {
+    position: relative; width: 46px; height: 46px; border-radius: 50%;
+    border: 2px solid var(--brown); background: rgba(255,240,217,.75); color: var(--brown);
+    display: flex; align-items: center; justify-content: center; cursor: pointer; transition: .2s;
+}
+.tb-icon:hover { background: var(--terracotta); border-color: var(--terracotta); color: #FFF8EC; }
+.tb-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.tb-icon .nav-badge { top: -7px; right: -7px; }
+
+.btn-main, .btn-alt {
+    padding: 12px 26px; border-radius: 30px; border: 2px solid var(--brown);
+    font: bold 16px Georgia, serif; cursor: pointer; transition: .25s;
+}
+.btn-main { background: var(--terracotta); color: #FFF8EC; border-color: var(--terracotta); }
+.btn-main:hover { background: var(--dark-brown); border-color: var(--dark-brown); }
+.btn-alt { background: transparent; color: var(--dark-brown); }
+.btn-alt:hover { background: var(--beige); }
+
+.card-cart-btn {
+    width: 100%; margin-top: 10px; padding: 9px 10px; border-radius: 22px;
+    border: 2px solid var(--terracotta); background: transparent; color: var(--terracotta);
+    font: bold 14px Georgia, serif; cursor: pointer; transition: .2s;
+}
+.card-cart-btn:hover, .card-cart-btn.in-cart { background: var(--terracotta); color: #FFF8EC; }
+.products-grid .product-info { cursor: pointer; }
+
+.shop-toast {
+    position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(20px);
+    background: var(--dark-brown); color: #FFF8EC; padding: 12px 22px; border-radius: 30px;
+    font: bold 15px Georgia, serif; opacity: 0; pointer-events: none; transition: .3s; z-index: 10000;
+}
+.shop-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+.empty-box {
+    max-width: 520px; margin: 40px auto; text-align: center; padding: 40px 20px;
+    background: rgba(255,240,217,.65); border: 2px solid var(--brown); border-radius: 16px;
+}
+.empty-box h3 { color: var(--dark-brown); font-size: 26px; font-style: italic; margin-bottom: 10px; }
+.empty-box p { margin-bottom: 20px; font-style: italic; }
+
+/* Product detail page */
+.pd-wrap { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 34px; }
+.pd-gallery { display: grid; grid-template-columns: 90px 1fr; gap: 14px; align-items: start; }
+.pd-gallery.single { grid-template-columns: 1fr; }
+.pd-thumbs { display: flex; flex-direction: column; gap: 10px; }
+.pd-thumb { width: 90px; height: 90px; border: 2px solid var(--brown); border-radius: 10px; overflow: hidden; cursor: pointer; opacity: .7; }
+.pd-thumb.active { opacity: 1; outline: 3px solid var(--terracotta); }
+.pd-thumb img, .pd-thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pd-main { height: 520px; border: 2px solid var(--brown); border-radius: 16px; overflow: hidden; background: rgba(229,205,177,.85); }
+.pd-main img, .pd-main video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pd-info { background: rgba(255,240,217,.65); border: 2px solid var(--brown); border-radius: 16px; padding: 26px; }
+.pd-brand { font-size: 13px; font-weight: bold; letter-spacing: 1px; color: var(--terracotta); text-transform: uppercase; }
+.pd-name { color: var(--dark-brown); font-size: 30px; margin: 6px 0 12px; }
+.pd-rating { display: inline-block; padding: 4px 12px; border: 1px solid var(--brown); border-radius: 6px; background: #FFF8EC; font-weight: bold; font-size: 14px; }
+.pd-rating b { color: var(--terracotta); }
+.pd-price { color: var(--dark-brown); font-size: 32px; font-weight: bold; margin-top: 16px; }
+.pd-tax { font-size: 13px; font-style: italic; margin-bottom: 20px; }
+.pd-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 22px; }
+.pd-heart.wished { background: var(--terracotta); border-color: var(--terracotta); color: #FFF8EC; }
+.pd-heart.wished svg { fill: #FFF8EC; }
+.pd-points { list-style: none; border-top: 1px solid rgba(101,57,31,.4); padding-top: 14px; }
+.pd-points li { padding: 6px 0; font-size: 15px; }
+.pd-points li::before { content: "✦ "; color: var(--terracotta); }
+.pd-morecat { display: inline-block; margin-top: 14px; background: none; border: none; color: var(--terracotta); font: bold 15px Georgia, serif; cursor: pointer; text-decoration: underline; }
+
+/* Cart page */
+.cart-wrap { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: start; }
+.cart-item { display: grid; grid-template-columns: 130px 1fr; gap: 16px; background: rgba(255,240,217,.65); border: 2px solid var(--brown); border-radius: 16px; padding: 12px; margin-bottom: 18px; }
+.cart-thumb { width: 130px; height: 150px; border-radius: 10px; overflow: hidden; cursor: pointer; border: 1px solid rgba(101,57,31,.35); background: rgba(229,205,177,.85); }
+.cart-thumb img, .cart-thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cart-name { color: var(--dark-brown); font-size: 18px; font-weight: bold; cursor: pointer; margin: 3px 0 6px; }
+.cart-name:hover { color: var(--terracotta); }
+.cart-price { color: var(--dark-brown); font-size: 19px; font-weight: bold; margin-bottom: 10px; }
+.qty-row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.qty-btn { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--brown); background: #FFF8EC; color: var(--dark-brown); font: bold 18px Georgia, serif; cursor: pointer; line-height: 1; }
+.qty-btn:hover { background: var(--terracotta); color: #FFF8EC; }
+.cart-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.cart-btns .btn-main, .cart-btns .btn-alt { padding: 9px 22px; font-size: 15px; }
+.sum-box { background: rgba(255,240,217,.65); border: 2px solid var(--brown); border-radius: 16px; padding: 22px; position: sticky; top: 20px; }
+.sum-box h3 { color: var(--dark-brown); font-size: 20px; margin-bottom: 14px; letter-spacing: 1px; }
+.sum-row { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; font-size: 15px; }
+.sum-row.total { border-top: 2px solid var(--brown); margin-top: 8px; padding-top: 14px; font-weight: bold; font-size: 19px; color: var(--dark-brown); }
+.sum-free { color: #1F7A4D; font-weight: bold; }
+.sum-item { display: flex; gap: 10px; align-items: center; padding: 6px 0; font-size: 14px; }
+.sum-item .cart-thumb { width: 48px; height: 56px; cursor: default; flex: none; }
+
+/* Checkout / payment page */
+.co-wrap { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px; align-items: start; }
+.co-sec { background: rgba(255,240,217,.65); border: 2px solid var(--brown); border-radius: 16px; padding: 22px; margin-bottom: 20px; }
+.co-sec h3 { color: var(--dark-brown); font-size: 19px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+.co-num { width: 30px; height: 30px; border-radius: 50%; background: var(--terracotta); color: #FFF8EC; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.co-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.co-grid .full { grid-column: 1 / -1; }
+.co-field label { display: block; font-size: 13px; font-weight: bold; margin-bottom: 5px; }
+.co-input { width: 100%; padding: 11px 12px; border: 1px solid var(--brown); border-radius: 6px; background: var(--cream); font: 15px Georgia, serif; color: var(--dark-brown); outline: none; }
+.co-input:focus { border-color: var(--terracotta); box-shadow: 0 0 0 2px rgba(154,79,43,.25); }
+.addr-type { display: flex; gap: 18px; font-size: 15px; }
+.pay-opt { border: 2px solid var(--brown); border-radius: 12px; margin-bottom: 12px; background: #FFF8EC; overflow: hidden; }
+.pay-opt.active { border-color: var(--terracotta); }
+.pay-head { display: flex; align-items: center; gap: 10px; padding: 13px 16px; cursor: pointer; font-weight: bold; color: var(--dark-brown); }
+.pay-head input { accent-color: #9A4F2B; }
+.pay-body { display: none; padding: 4px 16px 16px; }
+.pay-opt.active .pay-body { display: block; }
+.upi-apps { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.upi-app { padding: 9px 16px; border: 2px solid var(--brown); border-radius: 22px; background: var(--cream); color: var(--dark-brown); font: bold 14px Georgia, serif; cursor: pointer; }
+.upi-app.active, .upi-app:hover { background: var(--terracotta); border-color: var(--terracotta); color: #FFF8EC; }
+.place-btn { width: 100%; padding: 16px; font-size: 19px; letter-spacing: 1px; }
+
+@media (max-width: 900px) {
+    .pd-wrap, .cart-wrap, .co-wrap { grid-template-columns: 1fr; }
+    .pd-gallery { grid-template-columns: 1fr; }
+    .pd-thumbs { flex-direction: row; order: 2; }
+    .pd-main { height: 380px; }
+    .sum-box { position: static; }
+}
+@media (max-width: 600px) {
+    .co-grid { grid-template-columns: 1fr; }
+    .cart-item { grid-template-columns: 100px 1fr; }
+    .cart-thumb { width: 100px; height: 120px; }
+    .tb-icon { width: 40px; height: 40px; }
+}
+
+
+/* =========================
+   LOGIN / OTP / PROFILE / SUCCESS POPUPS
+========================= */
+.auth-modal { position: fixed; inset: 0; z-index: 3000; background: rgba(60,30,15,.62); display: none; align-items: center; justify-content: center; padding: 20px; overflow-y: auto; }
+.auth-modal.open { display: flex; }
+.auth-card { position: relative; width: 100%; max-width: 440px; background: var(--cream); border: 2px solid var(--brown); border-radius: 12px; padding: 30px 28px 26px; box-shadow: 0 18px 50px rgba(0,0,0,.35); color: var(--dark-brown); }
+.auth-card h2 { font-size: 28px; font-style: italic; color: var(--dark-brown); margin-bottom: 4px; text-align: center; }
+.auth-sub { text-align: center; font-style: italic; margin-bottom: 18px; font-size: 15px; }
+.auth-close { position: absolute; top: 8px; right: 12px; background: none; border: none; font-size: 30px; line-height: 1; cursor: pointer; color: var(--brown); }
+.auth-close:hover { color: var(--terracotta); }
+.auth-card .co-field { margin-bottom: 14px; }
+.auth-hint { font-size: 13px; font-style: italic; min-height: 18px; margin: -6px 0 12px; }
+.otp-box { border: 1px dashed var(--terracotta); border-radius: 8px; padding: 12px; margin-bottom: 14px; background: rgba(154,79,43,.06); }
+.otp-line { display: flex; gap: 10px; align-items: stretch; }
+.otp-line .co-input { flex: 1; letter-spacing: 6px; text-align: center; font-size: 18px; }
+.otp-line .btn-alt { padding: 0 18px; font-size: 15px; white-space: nowrap; }
+.otp-msg { font-size: 13px; margin-top: 8px; font-weight: bold; }
+.otp-msg.ok { color: #1f8a3b; }
+.otp-msg.err { color: #b3261e; }
+.otp-demo { font-size: 12px; font-style: italic; margin-top: 6px; }
+.otp-resend { background: none; border: none; color: var(--terracotta); text-decoration: underline; cursor: pointer; font: 13px Georgia, serif; padding: 0; margin-top: 6px; }
+.auth-card .btn-main.full { width: 100%; margin-top: 4px; padding: 13px; font-size: 17px; }
+.auth-card .btn-main:disabled { opacity: .45; cursor: not-allowed; background: var(--terracotta); border-color: var(--terracotta); }
+.co-input[readonly] { background: #f4e2c6; cursor: default; }
+.success-card { text-align: center; max-width: 380px; }
+.tick-circle { width: 84px; height: 84px; border-radius: 50%; background: #1f8a3b; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; animation: tickPop .45s ease; }
+.tick-circle svg { width: 46px; height: 46px; fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+@keyframes tickPop { 0% { transform: scale(.3); opacity: 0; } 70% { transform: scale(1.12); } 100% { transform: scale(1); opacity: 1; } }
+.success-card p { margin-bottom: 18px; font-style: italic; }
+.prof-avatar { width: 72px; height: 72px; border-radius: 50%; background: var(--terracotta); color: #FFF8EC; font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; text-transform: uppercase; }
+.prof-row { display: flex; justify-content: space-between; gap: 14px; padding: 11px 0; border-bottom: 1px solid var(--beige); font-size: 16px; }
+.prof-row b { color: var(--brown); }
+.prof-row span { text-align: right; word-break: break-all; }
+.prof-actions { display: flex; gap: 12px; margin-top: 20px; }
+.prof-actions button { flex: 1; padding: 11px; font-size: 16px; }
+
+/* ===== v3: terms, photo, combos, profile, orders, celebration ===== */
+.terms-row { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; margin: 4px 0 14px; line-height: 1.45; }
+.terms-row input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--terracotta); flex: none; }
+.terms-row a { color: var(--terracotta); text-decoration: underline; cursor: pointer; }
+.pf-av { width: 72px; height: 72px; border-radius: 50%; background: var(--terracotta) center/cover no-repeat; color: #FFF8EC; font-size: 30px; display: flex; align-items: center; justify-content: center; text-transform: uppercase; border: 2px solid var(--brown); flex: none; }
+.pf-big { width: 110px; height: 110px; font-size: 46px; }
+.co-photo { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.co-photo small { display: block; font-style: italic; margin-bottom: 6px; }
+.pf-btn { padding: 8px 14px; font-size: 14px; margin: 0 8px 6px 0; border: 1.5px solid var(--brown); border-radius: 6px; cursor: pointer; font-family: Georgia, serif; background: transparent; color: var(--dark-brown); }
+.pf-btn:hover { background: var(--beige); }
+#cam-video { width: 100%; border-radius: 8px; background: #000; transform: scaleX(-1); margin-bottom: 8px; max-height: 320px; }
+.cb-list { position: absolute; left: 0; right: 0; top: 100%; z-index: 60; max-height: 210px; overflow-y: auto; background: var(--cream); border: 1px solid var(--brown); border-radius: 6px; box-shadow: 0 8px 20px rgba(0,0,0,.2); display: none; }
+.cb-list.open { display: block; }
+.cb-opt { padding: 9px 12px; cursor: pointer; font-size: 15px; }
+.cb-opt:hover { background: var(--beige); }
+.cb-opt small { opacity: .6; margin-left: 6px; }
+.pf-wrap, .od-wrap { max-width: 760px; margin: 0 auto; }
+.pf-head { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 20px; }
+.pf-head h3 { font-size: 26px; font-style: italic; color: var(--dark-brown); margin: 10px 0 6px; }
+.pf-box, .od-box { border: 1.5px solid var(--brown); border-radius: 10px; background: #FFF8EC; margin-bottom: 18px; overflow: hidden; }
+.pf-row { display: flex; justify-content: space-between; gap: 14px; padding: 14px 18px; border-bottom: 1px solid var(--beige); font-size: 16px; }
+.pf-row:last-child { border-bottom: none; }
+.pf-row span { text-align: right; word-break: break-all; }
+.pf-link { display: flex; width: 100%; justify-content: space-between; align-items: center; padding: 16px 18px; background: none; border: none; border-bottom: 1px solid var(--beige); font: bold 17px Georgia, serif; color: var(--dark-brown); cursor: pointer; text-align: left; }
+.pf-link:last-child { border-bottom: none; }
+.pf-link:hover { background: var(--beige); }
+.pf-link i { font-style: normal; font-size: 22px; }
+.pf-link.red, .pf-link.red:hover { color: #d32f2f; }
+.ord-card { display: flex; gap: 16px; align-items: center; padding: 14px 16px; border: 1.5px solid var(--brown); border-radius: 10px; background: #FFF8EC; margin-bottom: 14px; cursor: pointer; transition: .2s; }
+.ord-card:hover { background: var(--beige); }
+.ord-thumb { width: 84px; height: 84px; border-radius: 8px; overflow: hidden; flex: none; background: var(--beige); }
+.ord-thumb img, .ord-thumb video { width: 100%; height: 100%; object-fit: cover; }
+.ord-info { flex: 1; min-width: 0; }
+.ord-status { font-weight: bold; font-size: 15px; color: #1f8a3b; }
+.ord-status.done { color: #1f8a3b; }
+.ord-name { font-size: 17px; color: var(--dark-brown); margin: 3px 0; }
+.ord-meta { font-size: 13px; font-style: italic; }
+.ord-arrow { font-size: 28px; color: var(--brown); }
+.od-box h4 { padding: 12px 18px; background: var(--beige); font-size: 14px; letter-spacing: 1px; color: var(--dark-brown); }
+.od-pad { padding: 14px 18px; font-size: 15px; line-height: 1.6; }
+.od-item { display: flex; gap: 14px; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--beige); cursor: pointer; }
+.od-item:last-child { border-bottom: none; }
+.od-item .ord-thumb { width: 72px; height: 72px; }
+.tl { list-style: none; padding: 16px 22px; }
+.tl li { position: relative; padding: 0 0 18px 30px; font-size: 15px; opacity: .55; }
+.tl li:last-child { padding-bottom: 0; }
+.tl li::before { content: ""; position: absolute; left: 0; top: 2px; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--brown); background: var(--cream); }
+.tl li::after { content: ""; position: absolute; left: 7px; top: 20px; bottom: -2px; width: 2px; background: var(--brown); opacity: .4; }
+.tl li:last-child::after { display: none; }
+.tl li.done { opacity: 1; font-weight: bold; }
+.tl li.done::before { background: #1f8a3b; border-color: #1f8a3b; }
+.tl li.done::after { background: #1f8a3b; opacity: 1; }
+.first-note { background: #e6f6ea; color: #1f6b34; border: 1px dashed #1f8a3b; border-radius: 6px; padding: 8px 10px; font-size: 13px; font-weight: bold; margin: 8px 0; }
+.sum-row s { opacity: .6; margin-right: 6px; }
+#celebrate { position: fixed; inset: 0; z-index: 5000; display: none; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 40%, #7a3d1d, #3a1c0c); padding: 20px; }
+#celebrate.open { display: flex; }
+#confetti { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.cel-card { position: relative; z-index: 2; text-align: center; background: var(--cream); border: 3px solid #e9c46a; border-radius: 16px; padding: 30px 34px; max-width: 460px; width: 100%; box-shadow: 0 20px 60px rgba(0,0,0,.5); animation: tickPop .6s ease; }
+.cel-emoji { font-size: 64px; }
+.cel-card h1 { font-size: 46px; color: var(--terracotta); font-style: italic; }
+.cel-card h2 { font-size: 22px; color: var(--dark-brown); margin: 6px 0 12px; }
+.cel-card p { margin-bottom: 10px; line-height: 1.5; }
+.cel-card .first-note { font-size: 15px; }
+
+/* =====================================================
+   v4: RELATED PRODUCTS + OUR STORY / ARTISANS STORY PAGE
+===================================================== */
+.pd-related { max-width: 1240px; margin: 46px auto 0; }
+.pd-related-title {
+    color: var(--dark-brown); font-size: clamp(22px, 2.4vw, 30px); font-style: italic;
+    display: inline-block; border-bottom: 3px solid var(--terracotta);
+    padding-bottom: 5px; margin-bottom: 22px;
+}
+
+.story-page { background: #FFF8EC; border-top: 2px solid rgba(101,57,31,.25); color: var(--dark-brown); position: relative; overflow: hidden;
+    background-image: radial-gradient(circle at 8% 12%, rgba(154,79,43,.08) 0 120px, transparent 121px), radial-gradient(circle at 94% 88%, rgba(154,79,43,.08) 0 160px, transparent 161px); }
+.story-zig { height: 4px; background: var(--terracotta); }
+.story-band { max-width: 1180px; margin: 0 auto; padding: 56px 6% 60px; }
+.story-title { display: inline-block; font-size: clamp(30px,3.2vw,44px); font-weight: bold; font-style: italic; color: var(--dark-brown); border-bottom: 3px solid var(--terracotta); padding-bottom: 6px; margin-bottom: 28px; }
+
+/* OUR STORY */
+.os-grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 54px; align-items: center; }
+.os-text { border-left: 4px solid var(--terracotta); padding: 4px 0 4px 28px; font-style: italic; font-weight: bold; font-size: clamp(15px,1.3vw,18.5px); line-height: 1.85; }
+.os-text h3 { font-size: clamp(22px,2.2vw,30px); color: var(--terracotta); margin-bottom: 12px; }
+.os-text p + p { margin-top: 14px; }
+.os-text .os-vision { background: rgba(255,240,217,.8); border: 2px solid var(--brown); border-radius: 14px; padding: 14px 18px; }
+.os-founders { text-align: center; }
+.os-photo { position: relative; width: clamp(210px,22vw,290px); aspect-ratio: 1; margin: 0 auto 22px; }
+.os-photo::before { content: ""; position: absolute; inset: -14px; border-radius: 50%; border: 3px dashed var(--terracotta); animation: osSpin 40s linear infinite; }
+.os-photo::after { content: "◆"; position: absolute; top: -26px; left: 50%; transform: translateX(-50%); color: var(--terracotta); font-size: 18px; background: #FFF8EC; padding: 0 8px; }
+.os-photo-in { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; border: 3px solid var(--brown); background: linear-gradient(135deg, var(--terracotta), var(--brown)); box-shadow: 8px 8px 0 var(--beige); color: #FFF8EC; display: flex; align-items: center; justify-content: center; font-size: 44px; font-style: italic; }
+.os-photo-in img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@keyframes osSpin { to { transform: rotate(360deg); } }
+.os-sign { font-family: "Mrs Saint Delafield", "Great Vibes", "Segoe Script", "Brush Script MT", cursive; font-size: clamp(46px,5vw,68px); line-height: 1; color: var(--dark-brown); transform: rotate(-4deg); text-shadow: 2px 2px 0 rgba(154,79,43,.25); }
+.os-sign i { font-size: .6em; color: var(--terracotta); padding: 0 6px; }
+.os-swoosh { display: block; width: min(280px,80%); height: 18px; margin: 2px auto 8px; }
+.os-pamo { font-weight: bold; letter-spacing: 6px; font-size: 14px; color: var(--terracotta); }
+.os-pamo span { border: 2px solid var(--terracotta); border-radius: 6px; padding: 1px 10px; margin: 0 6px; }
+.os-role { font-style: italic; font-size: 19px; margin-top: 8px; }
+
+/* ARTISANS STORY */
+.as-head { text-align: center; }
+.as-slider { position: relative; }
+.as-viewport { overflow: hidden; border-radius: 26px; }
+.as-track { display: flex; transition: transform .5s ease; }
+.as-card { flex: 0 0 100%; padding: 0 58px; }
+.as-in { display: grid; grid-template-columns: minmax(220px,340px) 1fr; gap: 44px; align-items: center; background: rgba(255,240,217,.65); border: 2px solid var(--brown); border-radius: 22px; padding: 34px 40px; position: relative; }
+.as-in::before, .as-in::after { content: "◆"; position: absolute; color: var(--terracotta); font-size: 15px; background: #FFF8EC; padding: 0 6px; top: -12px; }
+.as-in::before { left: 30px; } .as-in::after { right: 30px; }
+.as-img { aspect-ratio: 1; border: 3px solid var(--brown); border-radius: 16px; overflow: hidden; position: relative; background: repeating-linear-gradient(45deg, rgba(154,79,43,.18) 0 10px, rgba(232,209,181,.8) 10px 20px); box-shadow: 10px 10px 0 var(--beige); }
+.as-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.as-who { text-align: center; margin-top: 22px; font-style: italic; }
+.as-who b { display: block; font-size: 22px; color: var(--dark-brown); }
+.as-who span { color: var(--terracotta); font-size: 16px; }
+.as-info { font-style: italic; font-weight: bold; font-size: clamp(15px,1.3vw,18.5px); line-height: 1.85; border-left: 4px solid var(--terracotta); padding-left: 26px; }
+.as-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 44px; height: 44px; border-radius: 50%; cursor: pointer; border: 2px solid var(--brown); background: #FFF0D9; color: var(--dark-brown); font: 26px/1 Georgia, serif; transition: .25s; }
+.as-arrow:hover { background: var(--terracotta); border-color: var(--terracotta); color: #FFF8EC; }
+.as-prev { left: 4px; } .as-next { right: 4px; }
+.as-dots { display: flex; justify-content: center; gap: 10px; margin-top: 22px; }
+.as-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--brown); background: transparent; cursor: pointer; padding: 0; }
+.as-dot.active { background: var(--terracotta); border-color: var(--terracotta); }
+@media (max-width: 860px) {
+    .os-grid { grid-template-columns: 1fr; gap: 40px; } .os-founders { order: -1; }
+    .as-card { padding: 0 4px; } .as-in { grid-template-columns: 1fr; padding: 28px 20px; gap: 26px; }
+    .as-arrow { top: 120px; transform: none; width: 36px; height: 36px; font-size: 22px; } .as-info { padding-left: 16px; }
+}
+
+
+/* ===== v6 additions ===== */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 2px; }
+
+.contact-page { background: #FFF8EC; color: var(--dark-brown); }
+.ct-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 54px; align-items: start; }
+.ct-info h3 { font-size: clamp(22px,2.2vw,30px); color: var(--terracotta); margin-bottom: 10px; }
+.ct-info > p { line-height: 1.7; font-size: 17px; margin-bottom: 20px; }
+.ct-list { list-style: none; border-top: 1px solid rgba(101,57,31,.3); }
+.ct-list li { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(101,57,31,.3); font-size: 16px; }
+.ct-list b { flex: 0 0 96px; }
+.ct-form { background: var(--cream); border: 2px solid var(--brown); border-radius: 12px; padding: 26px; }
+.ct-form label { display: block; font-weight: bold; margin-bottom: 5px; font-size: 15px; }
+.ct-form input, .ct-form textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--brown); border-radius: 6px; background: #FFF8EC; font: 15px Georgia, serif; color: var(--dark-brown); margin-bottom: 14px; }
+.ct-form textarea { min-height: 110px; resize: vertical; }
+.ct-form button { background: var(--terracotta); color: #FFF8EC; border: 2px solid var(--terracotta); border-radius: 8px; padding: 12px 26px; font: bold 16px Georgia, serif; cursor: pointer; }
+.ct-form button:hover { background: var(--dark-brown); border-color: var(--dark-brown); }
+.ct-msg { margin-top: 12px; font-weight: bold; font-size: 14px; min-height: 20px; }
+.ct-msg.ok { color: #1f6b3a; } .ct-msg.err { color: #b3261e; }
+
+.site-footer { background: var(--dark-brown); color: var(--cream); padding: 44px 6% 20px; }
+.ft-grid { max-width: 1180px; margin: 0 auto; padding: 0 6%; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; }
+.site-footer h4 { font-size: 20px; margin-bottom: 12px; color: var(--beige); }
+.site-footer p { line-height: 1.7; }
+.site-footer a, .site-footer button { display: block; background: none; border: none; color: var(--cream); font: 16px Georgia, serif; text-decoration: none; padding: 4px 0; cursor: pointer; text-align: left; }
+.site-footer a:hover, .site-footer button:hover { color: var(--beige); text-decoration: underline; }
+.ft-bottom { max-width: 1180px; margin: 30px auto 0; padding: 16px 6% 0; border-top: 1px solid rgba(255,240,217,.3); font-size: 14px; font-style: italic; }
+@media (max-width: 750px) { .ct-grid, .ft-grid { grid-template-columns: 1fr; gap: 28px; } .ct-list li { flex-direction: column; gap: 2px; } .ct-list b { flex: none; } }
+
+/* v8: contact links, return policy, cart select, header avatar */
+.ct-link { color: var(--terracotta); font-weight: bold; text-decoration: none; word-break: break-all; }
+.ct-link:hover { text-decoration: underline; }
+.ret-box { max-width: 860px; margin: 0 auto; background: var(--cream); border: 2px solid var(--brown); border-radius: 12px; padding: 24px 28px; color: var(--dark-brown); font: 16px/1.6 Georgia, serif; }
+.ret-box ul { margin: 12px 0 12px 20px; }
+.ret-box li { margin-bottom: 8px; }
+.ret-note { font-size: 13px; font-style: italic; margin: 10px 0; }
+.sel-row { display: flex; align-items: center; gap: 6px; font-size: 13px; margin-bottom: 6px; cursor: pointer; }
+.sel-row input { width: 17px; height: 17px; accent-color: var(--terracotta); cursor: pointer; }
+.hd-av { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; background: var(--terracotta) center / cover no-repeat; color: #FFF8EC; font: bold 15px Georgia, serif; border: 1.5px solid #FFF8EC; vertical-align: middle; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- MAIN LANDING + VIDEO + ALL COLLECTIONS VIEW -->
+<div id="main-site-view">
+
+<div class="homepage">
+
+    <!-- TOP TAGLINE -->
+    <div class="tagline">
+        <p>
+            Every piece carries a thumbprint of the hand that made it.
+        </p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img
+                src="PAMO Tribal Crafts Emblem(1).png"
+                alt="PAMO - The Tribal Crafts Logo"
+            >
+        </div>
+
+        <nav class="navigation">
+            <a href="#home" class="active">HOME</a>
+            <div class="nav-shop">
+                <a href="#shop">SHOP</a>
+                <div class="shop-menu">
+                    <button type="button" data-open-cat="pottery">Pottery</button>
+                    <button type="button" data-open-cat="jute">Jute Handbags</button>
+                    <button type="button" data-open-cat="bamboo">Bamboo</button>
+                    <button type="button" data-open-cat="wood">Wood</button>
+                    <button type="button" data-open-cat="lakkey">Lakkey Art</button>
+                    <button type="button" data-open-cat="buddhu">Buddhu Art</button>
+                </div>
+            </div>
+            <a href="#story">OUR STORY</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="#login" class="icon-link">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="7" r="4"></circle>
+                    <path d="M4 21c0-5 3-8 8-8s8 3 8 8"></path>
+                </svg>
+                Login
+            </a>
+
+            <button class="icon-link" id="search-toggle">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="10.5" cy="10.5" r="7"></circle>
+                    <path d="M16 16l5 5"></path>
+                </svg>
+                Search
+            </button>
+
+            <a href="#wishlist" class="icon-link">
+                <svg viewBox="0 0 24 24">
+                    <path d="M20.8 8.5c0 5-8.8 11-8.8 11s-8.8-6-8.8-11A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 8.8 2.5z"></path>
+                </svg>
+                Wishlist
+            </a>
+
+            <a href="#cart" class="icon-link">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 4h2l2.5 12h11L21 8H6"></path>
+                    <circle cx="9" cy="20" r="1"></circle>
+                    <circle cx="18" cy="20" r="1"></circle>
+                </svg>
+                Cart
+            </a>
+        </div>
+    </header>
+
+    <!-- SEARCH INPUT -->
+    <div class="search-box" id="search-box">
+        <div class="search-wrap">
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Hand-made handbags..."
+                aria-label="Hand-made handbags"
+                autocomplete="off"
+            >
+            <div class="search-suggest" id="search-suggest"></div>
+        </div>
+    </div>
+
+    <!-- MAIN HERO SECTION -->
+    <main class="hero" id="home">
+        <section class="hero-content">
+            <h2>
+                CARRY HOME A LIVING
+                <br>
+                TRADITION
+            </h2>
+
+            <div class="heading-decoration">
+                <span></span>
+                <b>◆ ◈ ◆</b>
+                <span></span>
+            </div>
+
+            <p class="description">
+                Handmade by tribal artisans, one piece
+                at a time. Every craft comes with the
+                story of the hand, the village and the
+                generations behind it.
+            </p>
+
+            <a href="#shop" class="discover-btn">
+                Discover the Craft &nbsp; ›
+            </a>
+        </section>
+
+        <!-- RIGHT SIDE IMAGE SLIDER -->
+        <section class="slider-container">
+            <button class="slider-arrow prev" id="prev" aria-label="Previous image">&#8249;</button>
+
+            <div class="slider-viewport">
+                <div class="slider" id="slider">
+                    <div class="slide" data-open-cat="pottery">
+                        <div class="slide-inner">
+                            <img src="slide-1.jpeg" alt="Handmade clay pottery">
+                        </div>
+                    </div>
+                    <div class="slide" data-open-cat="jute">
+                        <div class="slide-inner">
+                            <img src="slide-2.jpeg" alt="Handwoven jute handbags">
+                        </div>
+                    </div>
+                    <div class="slide" data-open-cat="bamboo">
+                        <div class="slide-inner">
+                            <img src="slide-3.jpeg" alt="Bamboo crafts">
+                        </div>
+                    </div>
+                    <div class="slide" data-open-cat="wood">
+                        <div class="slide-inner">
+                            <img src="slide-4.jpeg" alt="Hand-carved wooden crafts">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="slider-arrow next" id="next" aria-label="Next image">&#8250;</button>
+
+            <div class="slider-dots">
+                <button class="dot active" data-index="0" aria-label="Go to image 1"></button>
+                <button class="dot" data-index="1" aria-label="Go to image 2"></button>
+                <button class="dot" data-index="2" aria-label="Go to image 3"></button>
+                <button class="dot" data-index="3" aria-label="Go to image 4"></button>
+            </div>
+        </section>
+    </main>
+
+</div>
+
+
+<!-- =========================
+     VIDEO PAGE (SECOND PAGE)
+========================= -->
+
+<section class="video-page" id="video-page">
+
+    <div class="video-box">
+        <div class="video-frame">
+            <video id="page-video" src="video_handicrafts_1.mp4"
+                   muted loop playsinline preload="auto"></video>
+
+            <!-- BIG PLAY / PAUSE BUTTON IN THE MIDDLE -->
+            <button type="button" class="center-btn" id="center-btn" aria-label="Play or pause">
+                <svg class="icon-play" viewBox="0 0 24 24"><polygon points="7 4 20 12 7 20"></polygon></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+            </button>
+
+            <div class="video-bottom-bar">
+                <div class="seek-wrap" id="seek-wrap" aria-label="Video timeline">
+                    <div class="seek-bar" id="seek-bar">
+                        <div class="seek-fill" id="seek-fill"></div>
+                        <div class="seek-thumb" id="seek-thumb"></div>
+                    </div>
+                </div>
+
+                <div class="controls-row">
+                    <div class="controls-left">
+                        <div class="video-controls">
+                            <button class="ctrl-btn" id="back-btn" aria-label="Back 10 seconds">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                                    <path d="M3 3v5h5"></path>
+                                    <text x="12" y="15.5" text-anchor="middle" font-size="8" font-weight="700" stroke="none" fill="currentColor">10</text>
+                                </svg>
+                            </button>
+
+                            <button class="ctrl-btn" id="play-btn" aria-label="Play or pause">
+                                <svg class="icon-play" viewBox="0 0 24 24">
+                                    <polygon points="7 4 20 12 7 20" fill="currentColor"></polygon>
+                                </svg>
+                                <svg class="icon-pause" viewBox="0 0 24 24">
+                                    <rect x="6" y="4" width="4" height="16" fill="currentColor"></rect>
+                                    <rect x="14" y="4" width="4" height="16" fill="currentColor"></rect>
+                                </svg>
+                            </button>
+
+                            <button class="ctrl-btn" id="fwd-btn" aria-label="Forward 10 seconds">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                                    <path d="M21 3v5h-5"></path>
+                                    <text x="12" y="15.5" text-anchor="middle" font-size="8" font-weight="700" stroke="none" fill="currentColor">10</text>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <span class="time-display" id="time-display">0:00 / 0:00</span>
+                    </div>
+
+                    <div class="controls-right">
+                        <div class="quality-box" id="quality-box">
+                            <button class="quality-btn" id="quality-btn" type="button" aria-label="Video quality">
+                                <span id="quality-label">1080p</span>
+                            </button>
+                            <div class="quality-menu" id="quality-menu">
+                                <button class="quality-option active" type="button" data-quality="1080">1080p</button>
+                                <button class="quality-option" type="button" data-quality="720">720p</button>
+                                <button class="quality-option" type="button" data-quality="480">480p</button>
+                                <button class="quality-option" type="button" data-quality="360">360p</button>
+                            </div>
+                        </div>
+
+                        <button class="mute-btn" id="mute-btn" aria-label="Unmute video">
+                            <svg class="icon-off" viewBox="0 0 24 24">
+                                <path d="M11 5L6 9H3v6h3l5 4z"></path>
+                                <path d="M16 9l5 6"></path>
+                                <path d="M21 9l-5 6"></path>
+                            </svg>
+                            <svg class="icon-on" viewBox="0 0 24 24">
+                                <path d="M11 5L6 9H3v6h3l5 4z"></path>
+                                <path d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+                                <path d="M18.5 5.5a9 9 0 0 1 0 13"></path>
+                            </svg>
+                        </button>
+
+                        <!-- BIG / SMALL SCREEN -->
+                        <button class="mute-btn" id="fs-btn" aria-label="Full screen">
+                            <svg class="icon-expand" viewBox="0 0 24 24">
+                                <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path>
+                            </svg>
+                            <svg class="icon-compress" viewBox="0 0 24 24">
+                                <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-desc">
+        <div class="desc-viewport" id="desc-viewport">
+            <div class="desc-track" id="desc-track">
+                <h3>Made by Hand, Made with Heart</h3>
+                <div class="heading-decoration">
+                    <span></span>
+                    <b>◆ ◈ ◆</b>
+                    <span></span>
+                </div>
+                <p>
+                    Watch our tribal artisans at work, shaping every
+                    piece slowly and carefully with skills passed
+                    down through generations.
+                </p>
+                <p>
+                    From the first thread to the final stitch, each
+                    craft carries the story of the village, the
+                    tradition and the hands behind it.
+                </p>
+                <p>
+                    When you carry a PAMO piece home, you carry a
+                    living tradition with you.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     THIRD PAGE: ALL COLLECTIONS SECTION
+====================================== -->
+
+<section class="collections-page" id="shop">
+
+    <div class="collections-header">
+        <h2 class="collections-title">All Collections</h2>
+
+        <!-- Category Pills from 1st Raw Drawing -->
+        <div class="collection-pills">
+            <button type="button" class="collection-pill" data-open-cat="pottery">Pottery</button>
+            <button type="button" class="collection-pill" data-open-cat="jute">Jute Handbags</button>
+            <button type="button" class="collection-pill" data-open-cat="bamboo">Bamboo</button>
+            <button type="button" class="collection-pill" data-open-cat="wood">Wood</button>
+            <button type="button" class="collection-pill" data-open-cat="lakkey">Lakkey Art</button>
+            <button type="button" class="collection-pill" data-open-cat="buddhu">Buddhu Art</button>
+        </div>
+    </div>
+
+    <!-- 6 Category Boxes from 1st & 2nd Raw Drawings -->
+    <div class="collections-grid">
+
+        <!-- 1. Pottery -->
+        <div class="collection-card" data-open-cat="pottery">
+            <div class="collection-img-box">
+                <img src="pottery1.jpeg" alt="Pottery Collection">
+            </div>
+            <div class="collection-card-footer">
+                <h3 class="collection-name">Pottery</h3>
+                <span class="collection-view-all">VIEW ALL</span>
+            </div>
+        </div>
+
+        <!-- 2. Jute Handbags -->
+        <div class="collection-card" data-open-cat="jute">
+            <div class="collection-img-box">
+                <img src="Jutehandbags1.jpeg" alt="Jute Handbags Collection">
+            </div>
+            <div class="collection-card-footer">
+                <h3 class="collection-name">Jute Handbags</h3>
+                <span class="collection-view-all">VIEW ALL</span>
+            </div>
+        </div>
+
+        <!-- 3. Bamboo -->
+        <div class="collection-card" data-open-cat="bamboo">
+            <div class="collection-img-box">
+                <img src="bambooArt.jpeg" alt="Bamboo Collection">
+            </div>
+            <div class="collection-card-footer">
+                <h3 class="collection-name">Bamboo</h3>
+                <span class="collection-view-all">VIEW ALL</span>
+            </div>
+        </div>
+
+        <!-- 4. Buddhu Art -->
+        <div class="collection-card" data-open-cat="buddhu">
+            <div class="collection-img-box">
+                <img src="budhuart.jpeg" alt="Buddhu Art Collection">
+            </div>
+            <div class="collection-card-footer">
+                <h3 class="collection-name">Buddhu Art</h3>
+                <span class="collection-view-all">VIEW ALL</span>
+            </div>
+        </div>
+
+        <!-- 5. Wood -->
+        <div class="collection-card" data-open-cat="wood">
+            <div class="collection-img-box">
+                <img src="Wood9.jpeg" alt="Wood Collection">
+            </div>
+            <div class="collection-card-footer">
+                <h3 class="collection-name">Wood</h3>
+                <span class="collection-view-all">VIEW ALL</span>
+            </div>
+        </div>
+
+        <!-- 6. Lakkey Art -->
+        <div class="collection-card" data-open-cat="lakkey">
+            <div class="collection-img-box">
+                <img src="lakkey3.jpeg" alt="Lakkey Art Collection">
+            </div>
+            <div class="collection-card-footer">
+                <h3 class="collection-name">Lakkey Art</h3>
+                <span class="collection-view-all">VIEW ALL</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     FOURTH PAGE: OUR STORY (40%) + ARTISANS STORY (60%)
+     (based on the raw sketch)
+====================================== -->
+<section class="story-page" id="story">
+    <div class="story-zig"></div>
+
+    <!-- OUR STORY -->
+    <div class="story-band">
+        <h2 class="story-title">Our Story</h2>
+        <div class="os-grid">
+            <div class="os-text">
+                <h3>Why We Started PAMO</h3>
+                <p>Behind every clay pot, bamboo basket, and hand-carved wooden piece lies a story of patience, skill, and centuries-old tribal heritage. We started PAMO with a simple belief: the talented artisans who keep these traditions alive deserve direct recognition and fair value for their work.</p>
+                <p>By removing middlemen and bringing authentic tribal handicrafts directly to your doorstep, this platform creates sustainable livelihoods for rural artisan families.</p>
+                <p class="os-vision">Our Vision &amp; Aim: To empower tribal communities economically while ensuring their timeless art continues to thrive in modern homes for generations to come.</p>
+            </div>
+            <div class="os-founders">
+                <div class="os-photo"><div class="os-photo-in"><span>P &amp; M</span>
+                    <img src="founders.jpeg" alt="Pavani and Mounika" onerror="this.style.display='none'"></div></div>
+                <div class="os-sign">Pavani <i>&amp;</i> Mounika</div>
+                <svg class="os-swoosh" viewBox="0 0 280 18" fill="none" stroke="#9A4F2B" stroke-linecap="round"><path d="M4 12 C50 2, 90 18, 140 9 S230 4, 276 10" stroke-width="3"/><path d="M60 16 C110 10, 170 16, 220 13" stroke-width="1.5"/></svg>
+                <div class="os-pamo"><span>PA</span><span>MO</span></div>
+                <div class="os-role">Co-Founders</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="story-zig"></div>
+
+    <!-- ARTISANS STORY (4 sliding cards) -->
+    <div class="story-band">
+        <div class="as-head">
+            <h2 class="story-title">Artisans Story</h2>
+            <div class="heading-decoration"><span></span><b>◆ ◈ ◆</b><span></span></div>
+        </div>
+        <div class="as-slider" id="as-slider">
+            <button type="button" class="as-arrow as-prev" id="as-prev" aria-label="Previous artisan">&#8249;</button>
+            <div class="as-viewport"><div class="as-track" id="as-track">
+                    <div class="as-card"><div class="as-in">
+                        <div><div class="as-img"><img src="artisan-1.jpeg" alt="Rajeshwari, artisan from Chompi-Araku Valley" onerror="this.style.display='none'"></div>
+                            <div class="as-who"><b>RAJESHWARI</b><span>❖ CHOMPI-ARAKU VALLEY</span></div></div>
+                        <p class="as-info">Rajeshwari belongs to a family of tribal craftspeople in the Chompi-Araku Valley. She learned her craft by watching the elders at home, and today every piece she finishes carries that patience. Selling through PAMO means her work reaches homes directly and she is paid fairly for it.</p>
+                    </div></div>
+                    <div class="as-card"><div class="as-in">
+                        <div><div class="as-img"><img src="artisan-2.jpeg" alt="Dharani, artisan from Chompi-Araku Valley" onerror="this.style.display='none'"></div>
+                            <div class="as-who"><b>DHARANI</b><span>❖ CHOMPI-ARAKU VALLEY</span></div></div>
+                        <p class="as-info">Dharani's skills were handed down from her mother and grandmother, long before anyone thought of selling them. She is proudest of the pieces that still follow the old village patterns. With PAMO she can keep that tradition alive and earn from it.</p>
+                    </div></div>
+                    <div class="as-card"><div class="as-in">
+                        <div><div class="as-img"><img src="artisan-3.jpeg" alt="Chandhra Kala, artisan from Chompi-Araku Valley" onerror="this.style.display='none'"></div>
+                            <div class="as-who"><b>CHANDHRA KALA</b><span>❖ CHOMPI-ARAKU VALLEY</span></div></div>
+                        <p class="as-info">Chandhra Kala's days start early in the valley, with craft work fitted around home and the fields. Earning directly, without middlemen, has given her a steady income and a reason to teach the craft to the girls in her village.</p>
+                    </div></div>
+                    <div class="as-card"><div class="as-in">
+                        <div><div class="as-img"><img src="artisan-4.jpeg" alt="Kumari, artisan from Chompi-Araku Valley" onerror="this.style.display='none'"></div>
+                            <div class="as-who"><b>KUMARI</b><span>❖ CHOMPI-ARAKU VALLEY</span></div></div>
+                        <p class="as-info">Kumari hopes the next generation will see tribal art as something to be proud of, not something to leave behind. Every order that reaches her through PAMO is, for her, proof that the old craft still has a place in modern homes.</p>
+                    </div></div>
+            </div></div>
+            <button type="button" class="as-arrow as-next" id="as-next" aria-label="Next artisan">&#8250;</button>
+        </div>
+        <div class="as-dots" id="as-dots">
+            <button type="button" class="as-dot active" data-i="0" aria-label="Artisan 1"></button>
+            <button type="button" class="as-dot" data-i="1" aria-label="Artisan 2"></button>
+            <button type="button" class="as-dot" data-i="2" aria-label="Artisan 3"></button>
+            <button type="button" class="as-dot" data-i="3" aria-label="Artisan 4"></button>
+        </div>
+    </div>
+    <div class="story-zig"></div>
+</section>
+
+<!-- =====================================
+     CONTACT + FOOTER  (replace sample details with real ones)
+====================================== -->
+<section class="contact-page" id="contact">
+    <div class="story-zig"></div>
+    <div class="story-band">
+        <h2 class="story-title">Contact Us</h2>
+        <div class="ct-grid">
+            <div class="ct-info">
+                <h3>Questions about a craft or an order?</h3>
+                <p>Write to us about a piece you like, a gift, or a bulk order. We are happy to help.</p>
+                <ul class="ct-list">
+                    <li><b>Email</b><span><a class="ct-link" href="mailto:ayodhyaraobatti@gmail.com">ayodhyaraobatti@gmail.com</a></span></li>
+                    <li><b>Email</b><span><a class="ct-link" href="mailto:pavanikorra2@gmail.com">pavanikorra2@gmail.com</a></span></li>
+                    <li><b>WhatsApp</b><span><a class="ct-link" href="https://wa.me/918919741882?text=Hello%20PAMO%2C%20I%20would%20like%20to%20know%20about%20your%20handicrafts" target="_blank" rel="noopener">+91 8919741882</a></span></li>
+                    <li><b>WhatsApp</b><span><a class="ct-link" href="https://wa.me/916301138167?text=Hello%20PAMO%2C%20I%20would%20like%20to%20know%20about%20your%20handicrafts" target="_blank" rel="noopener">+91 6301138167</a></span></li>
+                    <li><b>Workshop</b><span>Chompi-Araku Valley, Andhra Pradesh</span></li>
+                    <li><b>Hours</b><span>Monday to Saturday, 10 am to 6 pm</span></li>
+                </ul>
+            </div>
+            <form class="ct-form" id="ct-form" novalidate>
+                <label for="ct-name">Your name</label>
+                <input id="ct-name" type="text" autocomplete="name">
+                <label for="ct-email">Email</label>
+                <input id="ct-email" type="email" autocomplete="email" placeholder="you@example.com">
+                <label for="ct-text">Message</label>
+                <textarea id="ct-text"></textarea>
+                <button type="submit">Send message</button>
+                <div class="ct-msg" id="ct-msg" role="status"></div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="contact-page" id="returns">
+    <div class="story-band">
+        <h2 class="story-title">Return &amp; Refund Policy</h2>
+        <div class="ret-box">
+            <p>Every PAMO piece is handmade by tribal artisans and packed with care. If something is not right, we will make it right.</p>
+            <ul>
+                <li><b>7-day returns:</b> You can request a return or replacement within 7 days of delivery if the item is damaged, defective, or not the one you ordered.</li>
+                <li><b>How to request:</b> Message us on WhatsApp or email with your order ID and clear photos. Please record a short video while opening the parcel, it helps us resolve your case quickly.</li>
+                <li><b>Handmade variations:</b> Small differences in colour, texture, size or pattern are natural in handmade crafts and are not treated as defects.</li>
+                <li><b>Not eligible:</b> custom or bulk orders, items used or damaged after delivery, and requests made after 7 days.</li>
+                <li><b>Refunds:</b> After we receive and check the item, the refund goes to your original payment method within 5 to 7 working days. For Cash on Delivery orders, we refund to the bank account or UPI ID you share with us. You may also choose a replacement.</li>
+                <li><b>Cancellation:</b> You can cancel an order before it is shipped by contacting us on WhatsApp or email.</li>
+            </ul>
+            <p>Need help? See our <a class="ct-link" href="#contact">Contact details</a>.</p>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="ft-grid">
+        <div>
+            <h4>PAMO | The Tribal Crafts</h4>
+            <p>Handmade by tribal artisans of the Chompi-Araku Valley and sent directly to your home, with fair value for every maker.</p>
+        </div>
+        <div>
+            <h4>Shop</h4>
+            <button type="button" data-open-cat="pottery">Pottery</button>
+            <button type="button" data-open-cat="jute">Jute Handbags</button>
+            <button type="button" data-open-cat="bamboo">Bamboo</button>
+            <button type="button" data-open-cat="wood">Wood</button>
+            <button type="button" data-open-cat="lakkey">Lakkey Art</button>
+            <button type="button" data-open-cat="buddhu">Buddhu Art</button>
+        </div>
+        <div>
+            <h4>Explore</h4>
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#contact">Contact</a>
+            <a href="#returns">Return Policy</a>
+            <p style="margin-top:10px;font-size:15px">Free delivery on your first order.</p>
+        </div>
+    </div> <hr>
+    <div class align= "center" "ft-bottom">&copy; 2026 PAMO - The Tribal Crafts.</div>
+</footer>
+
+</div><!-- END #main-site-view -->
+
+
+<!-- =====================================
+     SEPARATE CATEGORY PAGES VIEW
+====================================== -->
+
+<section class="category-view" id="category-view">
+
+    <div class="tagline" style="margin: -36px -5.6% 28px;">
+        <p>Every piece carries a thumbprint of the hand that made it.</p>
+    </div>
+
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" id="back-to-collections">
+            ‹ &nbsp;Back to All Collections
+        </button>
+
+        <div class="cat-title-wrap">
+            <h2 id="cat-page-title">Pottery</h2>
+            <p id="cat-page-subtitle">Handcrafted Tribal Collection</p>
+        </div>
+
+        <div style="width: 190px;"></div>
+    </div>
+
+    <!-- Quick Switch Between the 6 Category Pages -->
+    <div class="cat-switcher" id="cat-switcher">
+        <button type="button" class="cat-switch-btn" data-cat="pottery">Pottery (6)</button>
+        <button type="button" class="cat-switch-btn" data-cat="bamboo">Bamboo (14)</button>
+        <button type="button" class="cat-switch-btn" data-cat="wood">Wood (11)</button>
+        <button type="button" class="cat-switch-btn" data-cat="jute">Jute Handbags (5)</button>
+        <button type="button" class="cat-switch-btn" data-cat="buddhu">Buddhu Art (7)</button>
+        <button type="button" class="cat-switch-btn" data-cat="lakkey">Lakkey Art (4)</button>
+    </div>
+
+    <!-- Cards Container -->
+    <div class="products-grid" id="products-grid"></div>
+
+</section>
+
+
+<!-- =====================================
+     FULLSCREEN LIGHTBOX (FIT TO SCREEN)
+====================================== -->
+
+<div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
+    <div class="lightbox-content">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+
+        <div class="lightbox-media-wrap">
+            <button type="button" class="lightbox-nav lb-prev" id="lb-prev" aria-label="Previous">&#8249;</button>
+            <div id="lightbox-stage"></div>
+            <button type="button" class="lightbox-nav lb-next" id="lb-next" aria-label="Next">&#8250;</button>
+        </div>
+
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+</div>
+
+
+
+<!-- =====================================
+     (PART 2 - paste just above the JAVASCRIPT comment that comes before the first script tag)
+     WISHLIST / CART / PRODUCT / CHECKOUT PAGES
+====================================== -->
+
+<!-- WISHLIST PAGE -->
+<section class="category-view" id="wishlist-view">
+    <div class="tagline" style="margin: -36px -5.6% 28px;">
+        <p>Every piece carries a thumbprint of the hand that made it.</p>
+    </div>
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" data-act="back">‹ &nbsp;Back</button>
+        <div class="cat-title-wrap">
+            <h2>My Wishlist</h2>
+            <p id="wishlist-sub"></p>
+        </div>
+        <div style="width: 190px;"></div>
+    </div>
+    <div class="products-grid" id="wishlist-grid"></div>
+</section>
+
+<!-- CART PAGE -->
+<section class="category-view" id="cart-view">
+    <div class="tagline" style="margin: -36px -5.6% 28px;">
+        <p>Every piece carries a thumbprint of the hand that made it.</p>
+    </div>
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" data-act="back">‹ &nbsp;Back</button>
+        <div class="cat-title-wrap">
+            <h2>My Cart</h2>
+            <p id="cart-sub"></p>
+        </div>
+        <div style="width: 190px;"></div>
+    </div>
+    <div id="cart-content"></div>
+</section>
+
+<!-- PRODUCT DETAIL PAGE -->
+<section class="category-view" id="product-view">
+    <div class="tagline" style="margin: -36px -5.6% 28px;">
+        <p>Every piece carries a thumbprint of the hand that made it.</p>
+    </div>
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" data-act="back">‹ &nbsp;Back</button>
+        <div class="cat-title-wrap">
+            <h2>Product Details</h2>
+            <p>Handcrafted Tribal Collection</p>
+        </div>
+        <div style="width: 190px;"></div>
+    </div>
+    <div id="pd-content"></div>
+</section>
+
+<!-- CHECKOUT / PAYMENT PAGE -->
+<section class="category-view" id="checkout-view">
+    <div class="tagline" style="margin: -36px -5.6% 28px;">
+        <p>Every piece carries a thumbprint of the hand that made it.</p>
+    </div>
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" data-act="back">‹ &nbsp;Back</button>
+        <div class="cat-title-wrap">
+            <h2>Secure Payment</h2>
+            <p>My Profile • Address • Payment</p>
+        </div>
+        <div style="width: 190px;"></div>
+    </div>
+    <div id="co-content"></div>
+</section>
+
+
+<!-- LOGIN POPUP PAGE -->
+<div class="auth-modal" id="login-modal" aria-hidden="true">
+    <div class="auth-card">
+        <button type="button" class="auth-close" id="login-close" aria-label="Close">×</button>
+        <h2>Login to PAMO</h2>
+        <p class="auth-sub" id="login-sub">Enter your details to continue</p>
+
+        <div class="co-field"><label>Full Name</label><input class="co-input" id="lg-name" type="text" placeholder="Your name" autocomplete="off"></div>
+        <div class="co-field"><label>Email</label><input class="co-input" id="lg-email" type="email" placeholder="you@example.com" autocomplete="off"></div>
+        <div class="co-field"><label>Mobile Number</label><input class="co-input" id="lg-mobile" type="tel" maxlength="10" placeholder="10 digit mobile number" autocomplete="off"></div>
+        <div class="auth-hint" id="lg-hint"></div>
+
+        <div class="otp-box" id="lg-otp-box" style="display:none">
+            <label style="display:block;font-size:13px;font-weight:bold;margin-bottom:6px">Enter OTP</label>
+            <div class="otp-line">
+                <input class="co-input" id="lg-otp" type="tel" maxlength="6" placeholder="••••••" autocomplete="off">
+                <button type="button" class="btn-alt" id="lg-verify">Verify</button>
+            </div>
+            <div class="otp-msg" id="lg-otp-msg"></div>
+            <div class="otp-demo" id="lg-otp-demo"></div>
+            <button type="button" class="otp-resend" id="lg-resend">Resend OTP</button>
+        </div>
+
+        <label class="terms-row"><input type="checkbox" id="lg-terms"><span>By continuing, I agree to the Terms of Use and Privacy Policy and I'm above 18 years old.</span></label>
+        <button type="button" class="btn-main full" id="lg-login" disabled>LOGIN</button>
+    </div>
+</div>
+
+<!-- SUCCESS POPUP -->
+<div class="auth-modal" id="success-modal" aria-hidden="true">
+    <div class="auth-card success-card">
+        <div class="tick-circle"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+        <h2>Saved Successfully!</h2>
+        <p id="success-msg">Your details are saved. You are logged in.</p>
+        <button type="button" class="btn-main full" id="success-continue">Continue Shopping</button>
+    </div>
+</div>
+
+<!-- PROFILE POPUP -->
+<div class="auth-modal" id="profile-modal" aria-hidden="true">
+    <div class="auth-card">
+        <button type="button" class="auth-close" id="profile-close" aria-label="Close">×</button>
+        <div class="prof-avatar" id="prof-avatar">U</div>
+        <h2>My Profile</h2>
+        <p class="auth-sub">Your saved details</p>
+        <div class="prof-row"><b>Name</b><span id="prof-name"></span></div>
+        <div class="prof-row"><b>Email</b><span id="prof-email"></span></div>
+        <div class="prof-row"><b>Mobile</b><span id="prof-mobile"></span></div>
+        <div class="prof-actions">
+            <button type="button" class="btn-alt" id="prof-close2">Close</button>
+            <button type="button" class="btn-main" id="prof-logout">Logout</button>
+        </div>
+    </div>
+</div>
+
+<section class="category-view" id="profile-view">
+    <div class="tagline" style="margin: -36px -5.6% 28px;"><p>Every piece carries a thumbprint of the hand that made it.</p></div>
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" data-act="back">‹ &nbsp;Back</button>
+        <div class="cat-title-wrap"><h2>My Profile</h2><p>Account • Orders • Wishlist</p></div>
+        <div style="width: 190px;"></div>
+    </div>
+    <div id="profile-content"></div>
+</section>
+<section class="category-view" id="orders-view">
+    <div class="tagline" style="margin: -36px -5.6% 28px;"><p>Every piece carries a thumbprint of the hand that made it.</p></div>
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" data-act="back">‹ &nbsp;Back</button>
+        <div class="cat-title-wrap"><h2>My Orders</h2><p id="orders-sub"></p></div>
+        <div style="width: 190px;"></div>
+    </div>
+    <div id="orders-content"></div>
+</section>
+<section class="category-view" id="order-view">
+    <div class="tagline" style="margin: -36px -5.6% 28px;"><p>Every piece carries a thumbprint of the hand that made it.</p></div>
+    <div class="cat-topbar">
+        <button type="button" class="back-collections-btn" data-act="back">‹ &nbsp;Back</button>
+        <div class="cat-title-wrap"><h2>Order Details</h2><p>Track your order</p></div>
+        <div style="width: 190px;"></div>
+    </div>
+    <div id="order-content"></div>
+</section>
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script src="db_sync.js"></script>
+<script>
+
+/* =========================
+   1. SEARCH BUTTON
+========================= */
+
+const searchToggle = document.getElementById("search-toggle");
+const searchBox = document.getElementById("search-box");
+
+searchToggle.addEventListener("click", function() {
+    searchBox.classList.toggle("show");
+    if (searchBox.classList.contains("show")) {
+        searchBox.querySelector("input").focus();
+    }
+});
+
+
+/* =========================
+   2. IMAGE SLIDER
+========================= */
+
+const slider = document.getElementById("slider");
+const dots = document.querySelectorAll(".dot");
+const prevButton = document.getElementById("prev");
+const nextButton = document.getElementById("next");
+const sliderContainer = document.querySelector(".slider-container");
+
+const total = slider.children.length;
+
+const firstClone = slider.children[0].cloneNode(true);
+firstClone.setAttribute("aria-hidden", "true");
+slider.appendChild(firstClone);
+
+let index = 0;
+let busy = false;
+let autoSlide;
+let fallbackTimer;
+
+function updateDots() {
+    dots.forEach(function (dot, n) {
+        dot.classList.toggle("active", n === index % total);
+    });
+}
+
+function goTo(i, animate) {
+    slider.style.transition = animate === false ? "none" : "transform 0.7s ease";
+    slider.style.transform = "translateX(-" + (i * 100) + "%)";
+    index = i;
+    updateDots();
+    clearTimeout(fallbackTimer);
+    if (animate !== false) fallbackTimer = setTimeout(finishTransition, 900);
+}
+
+/* if the browser never fires transitionend (page hidden / other page open), this unlocks the slider */
+function finishTransition() {
+    clearTimeout(fallbackTimer);
+    if (index === total) goTo(0, false);
+    busy = false;
+}
+
+function nextSlide() {
+    if (busy) return;
+    busy = true;
+    goTo(index + 1);
+}
+
+function previousSlide() {
+    if (busy) return;
+    busy = true;
+    if (index === 0) {
+        goTo(total, false);
+        void slider.offsetWidth;
+    }
+    goTo(index - 1);
+}
+
+slider.addEventListener("transitionend", function (e) {
+    if (e.target !== slider) return;
+    finishTransition();
+});
+
+function startAutoSlide() {
+    stopAutoSlide();
+    autoSlide = setInterval(nextSlide, 3500);
+}
+
+function stopAutoSlide() {
+    clearInterval(autoSlide);
+}
+
+nextButton.addEventListener("click", function () {
+    nextSlide();
+    startAutoSlide();
+});
+
+prevButton.addEventListener("click", function () {
+    previousSlide();
+    startAutoSlide();
+});
+
+dots.forEach(function (dot) {
+    dot.addEventListener("click", function () {
+        if (busy) return;
+        busy = true;
+        goTo(Number(dot.dataset.index));
+        startAutoSlide();
+    });
+});
+
+sliderContainer.addEventListener("mouseenter", stopAutoSlide);
+sliderContainer.addEventListener("mouseleave", startAutoSlide);
+sliderContainer.addEventListener("focusin", stopAutoSlide);
+sliderContainer.addEventListener("focusout", startAutoSlide);
+
+document.addEventListener("visibilitychange", function () {
+    document.hidden ? stopAutoSlide() : startAutoSlide();
+});
+
+startAutoSlide();
+
+/* restart the slider every time the home page is visible again */
+new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+        if (en.isIntersecting) { finishTransition(); startAutoSlide(); }
+        else { stopAutoSlide(); }
+    });
+}).observe(sliderContainer);
+
+
+/* =========================
+   3. VIDEO PAGE
+========================= */
+
+const pageVideo = document.getElementById("page-video");
+const muteBtn   = document.getElementById("mute-btn");
+const videoPage = document.getElementById("video-page");
+
+let userPaused = false;
+pageVideo.muted = true;
+
+new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            if (!userPaused) {
+                pageVideo.play().catch(function () {});
+            }
+        } else {
+            pageVideo.pause();
+        }
+    });
+}, { threshold: 0.5 }).observe(videoPage);
+
+muteBtn.addEventListener("click", function () {
+    pageVideo.muted = !pageVideo.muted;
+    pageVideo.volume = 1;
+
+    muteBtn.classList.toggle("sound-on", !pageVideo.muted);
+    muteBtn.setAttribute("aria-label",
+        pageVideo.muted ? "Unmute video" : "Mute video");
+
+    if (pageVideo.paused && !userPaused) {
+        pageVideo.play().catch(function () {});
+    }
+});
+
+const playBtn      = document.getElementById("play-btn");
+const backBtn      = document.getElementById("back-btn");
+const fwdBtn       = document.getElementById("fwd-btn");
+const seekWrap     = document.getElementById("seek-wrap");
+const seekBar      = document.getElementById("seek-bar");
+const seekFill     = document.getElementById("seek-fill");
+const seekThumb    = document.getElementById("seek-thumb");
+const timeDisplay  = document.getElementById("time-display");
+const qualityBtn   = document.getElementById("quality-btn");
+const qualityLabel = document.getElementById("quality-label");
+const qualityMenu  = document.getElementById("quality-menu");
+const qualityOpts  = document.querySelectorAll(".quality-option");
+
+const SKIP_SECONDS = 10;
+
+function formatTime(sec) {
+    if (!isFinite(sec) || sec < 0) return "0:00";
+    const mins = Math.floor(sec / 60);
+    const secs = Math.floor(sec % 60);
+    return mins + ":" + (secs < 10 ? "0" : "") + secs;
+}
+
+function updateProgressUI(time) {
+    const dur = pageVideo.duration;
+    const pct = (isFinite(dur) && dur > 0) ? Math.min(100, Math.max(0, (time / dur) * 100)) : 0;
+    seekFill.style.width = pct + "%";
+    seekThumb.style.left = pct + "%";
+    timeDisplay.textContent = formatTime(time) + " / " + formatTime(dur);
+}
+
+playBtn.addEventListener("click", function () {
+    if (pageVideo.paused) {
+        userPaused = false;
+        pageVideo.play().catch(function () {});
+    } else {
+        userPaused = true;
+        pageVideo.pause();
+    }
+});
+
+pageVideo.addEventListener("play", function () {
+    playBtn.classList.add("is-playing");
+});
+pageVideo.addEventListener("pause", function () {
+    playBtn.classList.remove("is-playing");
+});
+
+let pendingTargetTime = null;
+let clearTargetTimer  = null;
+
+function seekToFast(target) {
+    const dur = pageVideo.duration;
+    if (isFinite(dur) && dur > 0) {
+        target = Math.min(Math.max(0, target), dur);
+    } else {
+        target = Math.max(0, target);
+    }
+
+    pendingTargetTime = target;
+    clearTimeout(clearTargetTimer);
+    clearTargetTimer = setTimeout(function () {
+        pendingTargetTime = null;
+    }, 350);
+
+    updateProgressUI(target);
+
+    if (typeof pageVideo.fastSeek === "function" && pageVideo.seeking) {
+        pageVideo.fastSeek(target);
+    } else {
+        pageVideo.currentTime = target;
+    }
+
+    if (!userPaused && pageVideo.paused) {
+        pageVideo.play().catch(function () {});
+    }
+}
+
+function skipVideo(seconds) {
+    const baseTime = pendingTargetTime !== null ? pendingTargetTime : pageVideo.currentTime;
+    seekToFast(baseTime + seconds);
+}
+
+backBtn.addEventListener("click", function () { skipVideo(-SKIP_SECONDS); });
+fwdBtn.addEventListener("click",  function () { skipVideo(SKIP_SECONDS); });
+
+let isDraggingSeek = false;
+
+function scrubFromClientX(clientX) {
+    const rect = seekBar.getBoundingClientRect();
+    const ratio = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
+    if (isFinite(pageVideo.duration) && pageVideo.duration > 0) {
+        seekToFast(ratio * pageVideo.duration);
+    }
+}
+
+seekWrap.addEventListener("pointerdown", function (e) {
+    isDraggingSeek = true;
+    seekWrap.classList.add("dragging");
+    seekWrap.setPointerCapture(e.pointerId);
+    scrubFromClientX(e.clientX);
+});
+
+seekWrap.addEventListener("pointermove", function (e) {
+    if (!isDraggingSeek) return;
+    scrubFromClientX(e.clientX);
+});
+
+function stopScrub(e) {
+    if (!isDraggingSeek) return;
+    isDraggingSeek = false;
+    seekWrap.classList.remove("dragging");
+    if (e && seekWrap.hasPointerCapture(e.pointerId)) {
+        seekWrap.releasePointerCapture(e.pointerId);
+    }
+}
+
+seekWrap.addEventListener("pointerup", stopScrub);
+seekWrap.addEventListener("pointercancel", stopScrub);
+
+pageVideo.addEventListener("loadedmetadata", function () {
+    updateProgressUI(pageVideo.currentTime);
+});
+
+pageVideo.addEventListener("timeupdate", function () {
+    if (!isDraggingSeek && pendingTargetTime === null) {
+        updateProgressUI(pageVideo.currentTime);
+    }
+});
+
+qualityBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    qualityMenu.classList.toggle("open");
+});
+
+document.addEventListener("click", function () {
+    qualityMenu.classList.remove("open");
+});
+
+qualityOpts.forEach(function (opt) {
+    opt.addEventListener("click", function (e) {
+        e.stopPropagation();
+        const q = opt.dataset.quality;
+
+        qualityOpts.forEach(function (btn) { btn.classList.remove("active"); });
+        opt.classList.add("active");
+        qualityLabel.textContent = q + "p";
+        qualityMenu.classList.remove("open");
+
+        const customSrc = pageVideo.getAttribute("data-src-" + q);
+        if (customSrc && pageVideo.getAttribute("src") !== customSrc) {
+            const savedTime = pageVideo.currentTime;
+            const wasPlaying = !pageVideo.paused;
+            pageVideo.src = customSrc;
+            pageVideo.addEventListener("loadedmetadata", function restoreTime() {
+                pageVideo.currentTime = savedTime;
+                if (wasPlaying && !userPaused) {
+                    pageVideo.play().catch(function () {});
+                }
+                pageVideo.removeEventListener("loadedmetadata", restoreTime);
+            });
+        }
+
+        pageVideo.classList.remove("q-480", "q-360");
+        if (q === "480") pageVideo.classList.add("q-480");
+        if (q === "360") pageVideo.classList.add("q-360");
+    });
+});
+
+const descViewport = document.getElementById("desc-viewport");
+const descTrack    = document.getElementById("desc-track");
+const descOriginal = descTrack.innerHTML;
+
+function setDescScroll() {
+    descTrack.innerHTML = '<div class="desc-copy">' + descOriginal + '</div>';
+
+    const copy   = descTrack.firstElementChild;
+    const height = copy.offsetHeight;
+    const copies = Math.max(2, Math.ceil((descViewport.clientHeight + height) / height));
+
+    for (let i = 1; i < copies; i++) {
+        const clone = copy.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        descTrack.appendChild(clone);
+    }
+
+    descTrack.style.setProperty("--desc-end", "-" + height + "px");
+}
+
+setDescScroll();
+window.addEventListener("load", setDescScroll);
+window.addEventListener("resize", setDescScroll);
+
+
+/* =====================================================
+   4. THIRD PAGE & 6 SEPARATE CATEGORY PAGES DATA
+      Replace the local filenames below with your exact
+      image & video file names in your project folder.
+===================================================== */
+
+const CATEGORIES = {
+    pottery: {
+        title: "Pottery",
+        subtitle: "6 Handcrafted Earthenware Pieces",
+        items: [
+            { name: "Terracotta Handcrafted Pot", price: "₹100",  rating: "4.8", media: ["pottery1.jpeg"] },
+            { name: "Tribal Clay Water Vessel",  price: "₹300",  rating: "4.6", media: ["pottery2.jpeg", "pottery2_2.jpeg"] },
+            { name: "Earthen Decorative Urn",   price: "₹60",rating: "4.9", media: ["pottery3.jpeg", "pottery3_2.jpeg"] },
+            { name: "Hand-Carved Clay Pot",    price: "₹250",  rating: "4.7", media: ["pottery4.jpeg", "pottery4_2.jpeg"] },
+            { name: "Village Kiln Earthenware",    price: "₹110",rating: "4.5", media: ["pottery5.jpeg", "pottery5_2.jpeg"] },
+            { name: "Traditional Clay Craft",   price: "₹350",  rating: "4.8", media: ["pottery6.jpeg", "pottery6_2.jpeg"] }
+        ]
+    },
+
+    bamboo: {
+        title: "Bamboo",
+        subtitle: "13 Handwoven Bamboo Crafts",
+        items: [
+            /* 6 Single Slide Cards */
+            { name: "Handwoven Bamboo Basket",      price: "₹300",  rating: "4.4", media: ["bamboo1.jpeg"] },
+            { name: "Bamboo Shade Piece",        price: "₹80",  rating: "4.7", media: ["bamboo2.jpeg"] },
+            { name: "Tribal Bamboo Tray",       price: "₹480",  rating: "4.9", media: ["bamboo3.jpeg"] },
+            { name: "Handcrafted Bamboo Mat",   price: "₹620",  rating: "4.6", media: ["bamboo4.jpeg", "bamboo4_2.jpeg"] },
+            { name: "Bamboo Storage Box",       price: "₹740",  rating: "4.5", media: ["bamboo5.jpeg"] },
+            { name: "Bamboo Wall Hanging",      price: "₹60",  rating: "4.8", media: ["bamboo6.jpeg"] },
+            /* 8 Double Slide Cards */
+            { name: "Artisan Bamboo Decor",   price: "₹80",rating: "4.8", media: ["bamboo7.jpeg"] },
+            { name: "Woven Bamboo Accent",     price: "₹450",  rating: "4.6", media: ["bamboo8.jpeg"] },
+            { name: "Woven Bamboo Holder",  price: "₹280",  rating: "4.9", media: ["bamboo9.jpeg", "bamboo9_2.jpeg"] },
+            { name: "Natural Bamboo Craft",  price: "₹50",  rating: "4.7", media: ["bamboo10.jpeg"] },
+            { name: "Tribal Bamboo Weave",  price: "₹70",  rating: "4.5", media: ["bamboo11.jpeg"] },
+            { name: "Bamboo Art Showpiece",    price: "₹80",rating: "4.8", media: ["bamboo12.jpeg"] },
+            { name: "Handwoven Bamboo Decor", price: "₹200",  rating: "4.4", media: ["bamboo13.jpeg"] }
+         
+        ]
+    },
+
+    wood: {
+        title: "Wood",
+        subtitle: "11 Hand-Carved Wooden Creations",
+        items: [
+            /* 7 Single Slide Cards */
+            { name: "Hand-Carved Wood Figurine",  price: "₹1,100",rating: "4.7", media: ["wood1.jpeg"] },
+            { name: "Tribal Wooden Carving",         price: "₹1,350",rating: "4.9", media: ["wood2.jpeg"] },
+            { name: "Carved Wooden Piece",    price: "₹400",  rating: "4.6", media: ["wood3.jpeg"] },
+            { name: "Natural Wood Craft",     price: "₹80",  rating: "4.5", media: ["wood4.jpeg"] },
+            { name: "Artisan Wood Carving",   price: "₹70",rating: "4.8", media: ["wood5.jpeg"] },
+            { name: "Handcrafted Wood Piece",      price: "₹80",  rating: "4.8", media: ["wood6.jpeg"] },
+            { name: "Wooden Tribal Figure",        price: "₹80",rating: "4.6", media: ["wood7.jpeg"] },
+            /* 4 Double Slide Cards */
+            { name: "Carved Wood Decor",    price: "₹30",rating: "4.9", media: ["wood8.jpeg"] },
+            { name: "Heritage Wood Carving",    price: "₹750",rating: "4.7", media: ["Wood9.jpeg"] },
+            { name: "Tribal Wood Sculpture", price: "₹700",rating: "4.5", media: ["wood10.jpeg"] },
+            { name: "Hand-Turned Wood Piece",   price: "₹800",rating: "4.8", media: ["wood11.jpeg"] }
+        ]
+    },
+
+    jute: {
+        title: "Jute Handbags",
+        subtitle: "5 Handwoven Jute Bags",
+        items: [
+            /* 2 Single Slide Cards */
+            { name: "Handwoven Jute Tote Bag",     price: "₹790",  rating: "4.4", media: ["Jutehandbags1.jpeg"] },
+            { name: "Tribal Motif Jute Sling",     price: "₹680",  rating: "4.7", media: ["Jutehandbags2.jpeg"] },
+            /* 3 Double Slide Cards */
+            { name: "Embroidered Jute Handbag",    price: "₹990",  rating: "4.9", media: ["Jutehandbags3.jpeg"] },
+            { name: "Artisan Braided Jute Purse",  price: "₹890",  rating: "4.6", media: ["Jutehandbags4.jpeg", "jute_bag_4.mp4"] },
+            { name: "Heritage Jute Shoulder Bag",  price: "₹900",rating: "4.5", media: ["Jutehandbags5.jpeg", "jute_bag_5.mp4"] }
+        ]
+    },
+
+    buddhu: {
+        title: "Buddhu Art",
+        subtitle: "6 Traditional Buddhu Artworks",
+        items: [
+            /* 6 Single Image Cards */
+            { name: "Buddhu Folk Painting",       price: "₹450",rating: "4.8", media: ["budhu1.jpeg"] },
+            { name: "Sacred Motif Canvas",         price: "₹600",rating: "4.8", media: ["budhu2.jpeg"] },
+            { name: "Village Story Scroll",        price: "₹499",rating: "4.6", media: ["budhu3.jpeg"] },
+            { name: "Natural Pigment Wall Art",    price: "₹599",rating: "4.9", media: ["budhu4.jpeg"] },
+            { name: "Tribal Heritage Frame",       price: "₹499",rating: "4.7", media: ["budhu5.jpeg"] },
+           
+            /* 1 Video Card with Price & Details */
+            {
+                name: "Buddhu Art Live Creation",
+                price: "₹120",
+                rating: "4.5",
+                isVideo: true,
+                details: "Original hand-painted piece • Natural earth pigments • Framed",
+                media: ["budhu7.mp4"]
+            }
+        ]
+    },
+
+    lakkey: {
+        title: "Lakkey Art",
+        subtitle: "4 Lacquerware & Lakkey Creations",
+        items: [
+            /* 3 Single Slide Cards */
+            { name: "Lakkey Rani Figure",         price: "₹80",  rating: "4.8", media: ["lakkey1.jpeg"] },
+            { name: "Lakkey Raju Figure",      price: "₹80",  rating: "4.4", media: ["lakkey2.jpeg"] },
+            { name: "Traditional Lakkey Piece",     price: "₹120",rating: "4.7", media: ["lakkey3.jpeg"] },
+            /* 1 Double Slide Card */
+            { name: "Heritage Lakkey Art Set",     price: "₹150",rating: "4.9", media: ["lakkey4.jpeg", "lakkey4_2.jpeg"] }
+        ]
+    }
+};
+
+
+/* =========================
+   5. CATEGORY PAGE NAVIGATION & RENDERING
+========================= */
+
+const mainSiteView   = document.getElementById("main-site-view");
+const categoryView   = document.getElementById("category-view");
+const catPageTitle   = document.getElementById("cat-page-title");
+const catPageSub     = document.getElementById("cat-page-subtitle");
+const productsGrid   = document.getElementById("products-grid");
+const backToColBtn   = document.getElementById("back-to-collections");
+const catSwitchBtns  = document.querySelectorAll(".cat-switch-btn");
+
+function openCategoryPage(catKey) {
+    const data = CATEGORIES[catKey];
+    if (!data) return;
+
+    catPageTitle.textContent = data.title;
+    catPageSub.textContent   = data.subtitle;
+
+    catSwitchBtns.forEach(function (btn) {
+        btn.classList.toggle("active", btn.dataset.cat === catKey);
+    });
+
+    productsGrid.innerHTML = "";
+
+    data.items.forEach(function (item, idx) {
+        const card = document.createElement("div");
+        card.className = "product-card";
+
+        const hasTwoSlides = item.media.length > 1;
+        let slidesHTML = "";
+
+        item.media.forEach(function (src) {
+            if (/\.(mp4|webm|ogg)$/i.test(src)) {
+                slidesHTML += '<video src="' + src + '" muted loop playsinline preload="metadata"></video>';
+            } else {
+                slidesHTML += '<img src="' + src + '" alt="' + item.name + '">';
+            }
+        });
+
+        card.innerHTML =
+            '<div class="product-media" data-slide-idx="0">' +
+                '<div class="product-slides">' + slidesHTML + '</div>' +
+                '<button type="button" class="wish-btn" aria-label="Add to wishlist">' +
+                    '<svg viewBox="0 0 24 24">' +
+                        '<path d="M20.8 8.5c0 5-8.8 11-8.8 11s-8.8-6-8.8-11A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 8.8 2.5z"></path>' +
+                    '</svg>' +
+                '</button>' +
+                '<div class="rating-badge">' +
+                    '<span>' + item.rating + '</span>' +
+                    '<span class="star">★</span>' +
+                '</div>' +
+                (hasTwoSlides
+                    ? '<button type="button" class="mini-arrow mini-prev" aria-label="Previous">&#8249;</button>' +
+                      '<button type="button" class="mini-arrow mini-next" aria-label="Next">&#8250;</button>' +
+                      '<div class="mini-dots">' +
+                          '<span class="mini-dot active"></span>' +
+                          '<span class="mini-dot"></span>' +
+                      '</div>'
+                    : '') +
+            '</div>' +
+            '<div class="product-info">' +
+                '<div class="product-brand">PAMO • ' + data.title + '</div>' +
+                '<div class="product-name">' + item.name + '</div>' +
+                (item.details ? '<div class="product-sub">' + item.details + '</div>' : '') +
+                '<div class="product-price-row">' +
+                    '<span class="product-price">' + item.price + '</span>' +
+                    '<span class="product-stars-text" aria-label="5 out of 5 stars">★★★★★</span>' +
+                '</div>' +
+            '</div>';
+
+        /* Wishlist toggle */
+        const wishBtn = card.querySelector(".wish-btn");
+        wishBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            wishBtn.classList.toggle("wished");
+        });
+
+        /* Double slide controls */
+        const mediaBox = card.querySelector(".product-media");
+        const slidesTrack = card.querySelector(".product-slides");
+        const miniDots = card.querySelectorAll(".mini-dot");
+
+        function setCardSlide(newIdx) {
+            const totalSlides = item.media.length;
+            const normalized = (newIdx + totalSlides) % totalSlides;
+            mediaBox.dataset.slideIdx = normalized;
+            slidesTrack.style.transform = "translateX(-" + (normalized * 100) + "%)";
+            miniDots.forEach(function (d, i) {
+                d.classList.toggle("active", i === normalized);
+            });
+        }
+
+        if (hasTwoSlides) {
+            card.querySelector(".mini-prev").addEventListener("click", function (e) {
+                e.stopPropagation();
+                setCardSlide(Number(mediaBox.dataset.slideIdx) - 1);
+            });
+            card.querySelector(".mini-next").addEventListener("click", function (e) {
+                e.stopPropagation();
+                setCardSlide(Number(mediaBox.dataset.slideIdx) + 1);
+            });
+        }
+
+        /* Auto-preview video on hover if it's the video card */
+        const cardVideos = card.querySelectorAll("video");
+        if (cardVideos.length) {
+            mediaBox.addEventListener("mouseenter", function () {
+                cardVideos.forEach(function (v) { v.play().catch(function () {}); });
+            });
+            mediaBox.addEventListener("mouseleave", function () {
+                cardVideos.forEach(function (v) { v.pause(); });
+            });
+        }
+
+        /* Click image/video to open fullscreen fit-to-screen viewer */
+        mediaBox.addEventListener("click", function () {
+            openLightbox(item, Number(mediaBox.dataset.slideIdx));
+        });
+
+        productsGrid.appendChild(card);
+    });
+
+    pageVideo.pause();
+    mainSiteView.style.display = "none";
+    categoryView.classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function closeCategoryPage() {
+    categoryView.classList.remove("active");
+    mainSiteView.style.display = "block";
+    const shopSection = document.getElementById("shop");
+    if (shopSection) {
+        shopSection.scrollIntoView({ behavior: "smooth" });
+    }
+}
+
+document.querySelectorAll("[data-open-cat]").forEach(function (el) {
+    el.addEventListener("click", function () {
+        openCategoryPage(el.dataset.openCat);
+    });
+});
+
+catSwitchBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+        openCategoryPage(btn.dataset.cat);
+    });
+});
+
+backToColBtn.addEventListener("click", closeCategoryPage);
+
+
+/* =========================
+   6. FULLSCREEN LIGHTBOX (FIT TO SCREEN)
+========================= */
+
+const lightboxModal   = document.getElementById("lightbox-modal");
+const lightboxStage   = document.getElementById("lightbox-stage");
+const lightboxCaption = document.getElementById("lightbox-caption");
+const lightboxClose   = document.getElementById("lightbox-close");
+const lbPrev          = document.getElementById("lb-prev");
+const lbNext          = document.getElementById("lb-next");
+
+let lbItem  = null;
+let lbIndex = 0;
+
+function renderLightbox() {
+    if (!lbItem) return;
+    const src = lbItem.media[lbIndex];
+
+    if (/\.(mp4|webm|ogg)$/i.test(src)) {
+        lightboxStage.innerHTML =
+            '<video src="' + src + '" controls autoplay loop playsinline></video>';
+    } else {
+        lightboxStage.innerHTML =
+            '<img src="' + src + '" alt="' + lbItem.name + '">';
+    }
+    const slideCountText = lbItem.media.length > 1
+        ? " (" + (lbIndex + 1) + "/" + lbItem.media.length + ")"
+        : "";
+
+    lightboxCaption.innerHTML =
+        lbItem.name + slideCountText + '<span>' + lbItem.price + ' • 5.0 ★</span>';
+
+    lbPrev.style.display = lbItem.media.length > 1 ? "block" : "none";
+    lbNext.style.display = lbItem.media.length > 1 ? "block" : "none";
+}
+
+function openLightbox(item, startIdx) {
+    lbItem  = item;
+    lbIndex = startIdx || 0;
+    renderLightbox();
+    lightboxModal.classList.add("open");
+    lightboxModal.setAttribute("aria-hidden", "false");
+}
+
+function closeLightbox() {
+    lightboxModal.classList.remove("open");
+    lightboxModal.setAttribute("aria-hidden", "true");
+    lightboxStage.innerHTML = "";
+    lbItem = null;
+}
+
+lbPrev.addEventListener("click", function (e) {
+    e.stopPropagation();
+    if (!lbItem) return;
+    lbIndex = (lbIndex - 1 + lbItem.media.length) % lbItem.media.length;
+    renderLightbox();
+});
+
+lbNext.addEventListener("click", function (e) {
+    e.stopPropagation();
+    if (!lbItem) return;
+    lbIndex = (lbIndex + 1) % lbItem.media.length;
+    renderLightbox();
+});
+
+lightboxClose.addEventListener("click", closeLightbox);
+lightboxModal.addEventListener("click", function (e) {
+    if (e.target === lightboxModal) closeLightbox();
+});
+document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && lightboxModal.classList.contains("open")) {
+        closeLightbox();
+    }
+});
+
+
+/* =========================
+   PART 1: SEARCH SUGGESTIONS, VIDEO CLICK, FULL SCREEN
+   (Shop dropdown and slider clicks use the data-open-cat handler above)
+========================= */
+
+const searchInput   = document.getElementById("search-input");
+const searchSuggest = document.getElementById("search-suggest");
+
+function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function startsWord(text, q) { return text.toLowerCase().split(/[\s\-]+/).some(function (w) { return w.indexOf(q) === 0; }); }
+
+function searchMatches(q) {
+    const cats = [], others = [];
+    Object.keys(CATEGORIES).forEach(function (key) {
+        if (startsWord(CATEGORIES[key].title, q)) cats.push(key);
+    });
+    Object.keys(CATEGORIES).forEach(function (key) {
+        if (cats.indexOf(key) > -1) return;
+        CATEGORIES[key].items.forEach(function (it, i) {
+            if (startsWord(it.name, q)) others.push({ key: key, i: i, it: it });
+        });
+    });
+    return { cats: cats, others: others };
+}
+
+function renderSuggest() {
+    const q = searchInput.value.trim().toLowerCase();
+    if (!q) { searchSuggest.classList.remove("open"); return; }
+    const m = searchMatches(q);
+    let html = "";
+    m.cats.forEach(function (key) {
+        const c = CATEGORIES[key];
+        html += '<button type="button" class="sg-cat" data-cat="' + key + '">' + c.title + ' <small>View all ' + c.items.length + '</small></button>';
+        c.items.forEach(function (it, i) {
+            html += '<button type="button" class="sg-item" data-cat="' + key + '" data-idx="' + i + '">' + esc(it.name) + '<span>' + it.price + '</span></button>';
+        });
+    });
+    if (m.others.length) {
+        html += '<div class="sg-label">More matches</div>';
+        m.others.slice(0, 12).forEach(function (o) {
+            html += '<button type="button" class="sg-item" data-cat="' + o.key + '" data-idx="' + o.i + '">' + esc(o.it.name) + '<span>' + CATEGORIES[o.key].title + '</span></button>';
+        });
+    }
+    if (!html) html = '<div class="sg-empty">No collection found for "' + esc(q) + '"</div>';
+    searchSuggest.innerHTML = html;
+    searchSuggest.classList.add("open");
+}
+
+function goSearch(key, idx) {
+    searchSuggest.classList.remove("open");
+    searchInput.value = "";
+    searchBox.classList.remove("show");
+    openCategoryPage(key);
+    if (idx !== undefined) {
+        setTimeout(function () {
+            const card = productsGrid.children[Number(idx)];
+            if (!card) return;
+            card.scrollIntoView({ behavior: "smooth", block: "center" });
+            card.classList.add("hl");
+            setTimeout(function () { card.classList.remove("hl"); }, 2200);
+        }, 350);
+    }
+}
+
+searchInput.addEventListener("input", renderSuggest);
+searchInput.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { searchSuggest.classList.remove("open"); return; }
+    if (e.key !== "Enter") return;
+    const q = searchInput.value.trim().toLowerCase();
+    if (!q) return;
+    const m = searchMatches(q);
+    if (m.cats.length) goSearch(m.cats[0]);
+    else if (m.others.length) goSearch(m.others[0].key, m.others[0].i);
+    else renderSuggest();
+});
+searchSuggest.addEventListener("click", function (e) {
+    const btn = e.target.closest("button[data-cat]");
+    if (btn) goSearch(btn.dataset.cat, btn.dataset.idx);
+});
+document.addEventListener("click", function (e) {
+    if (!e.target.closest(".search-wrap") && !e.target.closest("#search-toggle")) {
+        searchSuggest.classList.remove("open");
+    }
+});
+
+/* VIDEO: click on the video or the middle button = play / pause */
+const centerBtn = document.getElementById("center-btn");
+pageVideo.addEventListener("click", function () { playBtn.click(); });
+centerBtn.addEventListener("click", function () { playBtn.click(); });
+pageVideo.addEventListener("play",  function () { centerBtn.classList.add("is-playing"); });
+pageVideo.addEventListener("pause", function () { centerBtn.classList.remove("is-playing"); });
+if (!pageVideo.paused) centerBtn.classList.add("is-playing");
+
+/* VIDEO: big / small screen */
+const fsBtn      = document.getElementById("fs-btn");
+const videoFrame = document.querySelector(".video-frame");
+
+fsBtn.addEventListener("click", function () {
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    } else {
+        const req = videoFrame.requestFullscreen || videoFrame.webkitRequestFullscreen;
+        if (req) req.call(videoFrame);
+    }
+});
+function syncFsIcon() {
+    fsBtn.classList.toggle("is-full", !!(document.fullscreenElement || document.webkitFullscreenElement));
+}
+document.addEventListener("fullscreenchange", syncFsIcon);
+document.addEventListener("webkitfullscreenchange", syncFsIcon);
+
+</script>
+
+
+<!-- =====================================
+     PART 3 - paste this WHOLE block just before the closing body tag
+     (after the existing script block ends)
+====================================== -->
+<script>
+(function () {
+"use strict";
+
+var STORE_W = "pamo_wishlist", STORE_C = "pamo_cart";
+
+function load(k) {
+    try { var v = JSON.parse(localStorage.getItem(k)); return Array.isArray(v) ? v : []; }
+    catch (e) { return []; }
+}
+var wishlist = load(STORE_W);   /* ["pottery:0", ...] */
+var cart     = load(STORE_C);   /* [{key:"pottery:0", qty:1}, ...] */
+
+function save() {
+    try {
+        localStorage.setItem(STORE_W, JSON.stringify(wishlist));
+        localStorage.setItem(STORE_C, JSON.stringify(cart));
+    } catch (e) {}
+}
+
+function el(id) { return document.getElementById(id); }
+function escH(t) { return String(t).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function money(n) { return "₹" + Number(n).toLocaleString("en-IN"); }
+
+function getItem(key) {
+    var p = String(key).split(":");
+    var cat = CATEGORIES[p[0]];
+    if (!cat || !cat.items[+p[1]]) return null;
+    var item = cat.items[+p[1]];
+    return { key: key, cat: p[0], idx: +p[1], catTitle: cat.title, item: item,
+             price: parseInt(String(item.price).replace(/[^\d]/g, ""), 10) || 0 };
+}
+function mediaTag(src, alt, controls) {
+    if (/\.(mp4|webm|ogg)$/i.test(src)) {
+        return '<video src="' + src + '" muted playsinline preload="metadata"' + (controls ? " controls" : "") + "></video>";
+    }
+    return '<img src="' + src + '" alt="' + escH(alt) + '">';
+}
+
+/* ---------- wishlist / cart data ---------- */
+function isWished(key) { return wishlist.indexOf(key) !== -1; }
+function toggleWish(key) {
+    if (!user) { requireLogin({ type: "wish", key: key }); return false; }
+    var i = wishlist.indexOf(key);
+    if (i === -1) { wishlist.push(key); toast("Saved to wishlist ♥"); }
+    else { wishlist.splice(i, 1); toast("Removed from wishlist"); }
+    save(); updateBadges();
+}
+function cartFind(key) { for (var i = 0; i < cart.length; i++) if (cart[i].key === key) return cart[i]; return null; }
+function cartAdd(key) {
+    if (!user) { requireLogin({ type: "cart", key: key }); return false; }
+    var f = cartFind(key);
+    if (f) f.qty += 1; else cart.push({ key: key, qty: 1 });
+    save(); updateBadges(); toast("Added to cart 🛒");
+    return true;
+}
+function cartRemove(key) {
+    cart = cart.filter(function (c) { return c.key !== key; });
+    save(); updateBadges();
+}
+
+function updateBadges() {
+    document.querySelectorAll(".js-wish-count").forEach(function (b) {
+        b.textContent = wishlist.length; b.classList.toggle("zero", wishlist.length === 0);
+    });
+    document.querySelectorAll(".js-cart-count").forEach(function (b) {
+        b.textContent = cart.length; b.classList.toggle("zero", cart.length === 0);
+    });
+}
+
+var toastEl = document.createElement("div");
+toastEl.className = "shop-toast";
+document.body.appendChild(toastEl);
+var toastTimer;
+function toast(msg) {
+    toastEl.textContent = msg; toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 1600);
+}
+
+/* ---------- icons ---------- */
+var ICON_HOME  = '<svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"></path><path d="M5 10v10h5v-6h4v6h5V10"></path></svg>';
+var ICON_HEART = '<svg viewBox="0 0 24 24"><path d="M20.8 8.5c0 5-8.8 11-8.8 11s-8.8-6-8.8-11A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 8.8 2.5z"></path></svg>';
+var ICON_CART  = '<svg viewBox="0 0 24 24"><path d="M3 4h2l2.5 12h11L21 8H6"></path><circle cx="9" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>';
+
+var ICON_USER  = '<svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"></circle><path d="M4 21c0-5 3-8 8-8s8 3 8 8"></path></svg>';
+
+/* ---------- navigation (separate pages) ---------- */
+var viewIds = { wishlist: "wishlist-view", cart: "cart-view", product: "product-view", checkout: "checkout-view" };
+var current = { view: "home" };
+var stack = [];
+
+function hideMyViews() {
+    for (var k in viewIds) el(viewIds[k]).classList.remove("active");
+}
+function hideAll() {
+    mainSiteView.style.display = "none";
+    categoryView.classList.remove("active");
+    hideMyViews();
+    pageVideo.pause();
+}
+function goHome() {
+    stack = []; current = { view: "home" };
+    hideAll();
+    mainSiteView.style.display = "block";
+    window.scrollTo({ top: 0 });
+}
+function showPage(view, param, noPush) {
+    if (current.view === view && current.param === param) return;
+    if (!noPush) stack.push(current);
+    current = { view: view, param: param };
+    hideAll();
+    if (view === "wishlist") renderWishlist();
+    else if (view === "cart") renderCart();
+    else if (view === "product") renderProduct(param);
+    else if (view === "checkout") renderCheckout();
+    else if (view === "profile") renderProfilePage();
+    else if (view === "orders") renderOrders();
+    else if (view === "order") renderOrderDetail(param);
+    el(viewIds[view]).classList.add("active");
+    window.scrollTo({ top: 0 });
+}
+function restore(e) {
+    if (e.view === "home") { current = e; hideAll(); mainSiteView.style.display = "block"; window.scrollTo({ top: 0 }); }
+    else if (e.view === "category") { openCategoryPage(e.param); }
+    else {
+        current = { view: "none" };
+        showPage(e.view, e.param, true);
+    }
+}
+function goBack() {
+    var prev = stack.pop();
+    if (!prev) { goHome(); return; }
+    restore(prev);
+}
+
+/* ---------- inject Home + Wishlist + Cart icons into every page top bar ---------- */
+document.querySelectorAll(".cat-topbar").forEach(function (bar) {
+    var first = bar.firstElementChild, last = bar.lastElementChild;
+
+    var left = document.createElement("div"); left.className = "tb-left";
+    var home = document.createElement("button");
+    home.type = "button"; home.className = "tb-icon"; home.title = "Home";
+    home.setAttribute("aria-label", "Home"); home.innerHTML = ICON_HOME;
+    home.setAttribute("data-act", "home");
+    bar.insertBefore(left, first);
+    left.appendChild(home); left.appendChild(first);
+
+    var right = document.createElement("div"); right.className = "tb-right";
+    right.innerHTML =
+        '<button type="button" class="tb-icon" title="Login / Profile" aria-label="Profile" data-act="user">' + ICON_USER + '</button>' +
+        '<button type="button" class="tb-icon" title="Wishlist" aria-label="Wishlist" data-act="wishlist">' + ICON_HEART +
+            '<span class="nav-badge js-wish-count zero">0</span></button>' +
+        '<button type="button" class="tb-icon" title="Cart" aria-label="Cart" data-act="cart">' + ICON_CART +
+            '<span class="nav-badge js-cart-count zero">0</span></button>';
+    bar.replaceChild(right, last);
+});
+
+/* ---------- main page header: wishlist & cart icons + number ---------- */
+document.querySelectorAll('.header-icons a[href="#wishlist"], .header-icons a[href="#cart"]').forEach(function (a) {
+    var isW = a.getAttribute("href") === "#wishlist";
+    var b = document.createElement("span");
+    b.className = "nav-badge zero " + (isW ? "js-wish-count" : "js-cart-count");
+    b.textContent = "0";
+    a.appendChild(b);
+    a.addEventListener("click", function (e) {
+        e.preventDefault();
+        showPage(isW ? "wishlist" : "cart");
+    });
+});
+/* HOME link in the main nav */
+document.querySelectorAll('.navigation a[href="#home"]').forEach(function (a) {
+    a.addEventListener("click", function () { if (current.view !== "home") goHome(); });
+});
+
+/* ---------- hook into the existing category page (cards stay the same) ---------- */
+var origOpenCategoryPage = openCategoryPage;
+openCategoryPage = function (catKey) {
+    hideMyViews();
+    origOpenCategoryPage(catKey);
+    current = { view: "category", param: catKey };
+
+    var cards = productsGrid.querySelectorAll(".product-card");
+    cards.forEach(function (card, i) {
+        var key = catKey + ":" + i;
+
+        /* heart: save + number */
+        var heart = card.querySelector(".wish-btn");
+        heart.classList.toggle("wished", isWished(key));
+        heart.addEventListener("click", function (e) {
+            e.stopPropagation();
+            toggleWish(key);
+            heart.classList.toggle("wished", isWished(key));
+        });
+
+        /* add to cart button */
+        var info = card.querySelector(".product-info");
+        var btn = document.createElement("button");
+        btn.type = "button"; btn.className = "card-cart-btn";
+        function paint() {
+            var inC = !!cartFind(key);
+            btn.textContent = inC ? "Go to Cart ›" : "Add to Cart";
+            btn.classList.toggle("in-cart", inC);
+        }
+        paint();
+        btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            if (cartFind(key)) showPage("cart");
+            else { cartAdd(key); paint(); }
+        });
+        info.appendChild(btn);
+
+        /* click name/price area -> product page */
+        info.addEventListener("click", function () { showPage("product", key); });
+
+        /* v4: click on the image/video -> product page too (arrows & heart keep working) */
+        card.addEventListener("click", function (e) {
+            if (!e.target.closest(".product-media")) return;
+            if (e.target.closest(".wish-btn, .mini-arrow")) return;
+            e.stopPropagation();
+            showPage("product", key);
+        }, true);
+    });
+};
+
+/* ---------- WISHLIST PAGE ---------- */
+function renderWishlist() {
+    var grid = el("wishlist-grid");
+    el("wishlist-sub").textContent = wishlist.length + (wishlist.length === 1 ? " item saved" : " items saved");
+    if (!wishlist.length) {
+        grid.innerHTML = '<div class="empty-box" style="grid-column:1/-1"><h3>Your wishlist is empty</h3>' +
+            '<p>Tap the ♥ on any product to save it here.</p>' +
+            '<button type="button" class="btn-main" data-act="home">Continue Shopping</button></div>';
+        return;
+    }
+    grid.innerHTML = wishlist.map(function (key) {
+        var d = getItem(key); if (!d) return "";
+        return '<div class="product-card">' +
+            '<div class="product-media" data-act="open" data-key="' + key + '">' +
+                '<div class="product-slides">' + mediaTag(d.item.media[0], d.item.name) + '</div>' +
+                '<button type="button" class="wish-btn wished" data-act="unwish" data-key="' + key + '" aria-label="Remove from wishlist">' + ICON_HEART.replace('<svg', '<svg') + '</button>' +
+                '<div class="rating-badge"><span>' + d.item.rating + '</span><span class="star">★</span></div>' +
+            '</div>' +
+            '<div class="product-info" data-act="open" data-key="' + key + '">' +
+                '<div class="product-brand">PAMO • ' + escH(d.catTitle) + '</div>' +
+                '<div class="product-name">' + escH(d.item.name) + '</div>' +
+                '<div class="product-price-row"><span class="product-price">' + escH(d.item.price) + '</span>' +
+                '<span class="product-stars-text">★★★★★</span></div>' +
+                '<button type="button" class="card-cart-btn" data-act="tocart" data-key="' + key + '">' +
+                    (cartFind(key) ? "Go to Cart ›" : "Move to Cart") + '</button>' +
+            '</div></div>';
+    }).join("");
+}
+
+/* ---------- PRODUCT PAGE ---------- */
+function relatedHTML(d) {
+    var list = CATEGORIES[d.cat].items, out = "";
+    list.forEach(function (it, i) {
+        var k = d.cat + ":" + i;
+        if (k === d.key) return;
+        out += '<div class="product-card">' +
+            '<div class="product-media" data-act="open" data-key="' + k + '">' +
+                '<div class="product-slides">' + mediaTag(it.media[0], it.name) + '</div>' +
+                '<div class="rating-badge"><span>' + it.rating + '</span><span class="star">★</span></div>' +
+            '</div>' +
+            '<div class="product-info" data-act="open" data-key="' + k + '">' +
+                '<div class="product-brand">PAMO • ' + escH(d.catTitle) + '</div>' +
+                '<div class="product-name">' + escH(it.name) + '</div>' +
+                '<div class="product-price-row"><span class="product-price">' + escH(it.price) + '</span>' +
+                '<span class="product-stars-text">★★★★★</span></div>' +
+            '</div></div>';
+    });
+    if (!out) return "";
+    return '<div class="pd-related"><h3 class="pd-related-title">More from ' + escH(d.catTitle) + '</h3>' +
+           '<div class="products-grid">' + out + '</div></div>';
+}
+function renderProduct(key) {
+    var d = getItem(key);
+    var box = el("pd-content");
+    if (!d) { box.innerHTML = ""; return; }
+    var media = d.item.media;
+    var thumbs = media.length > 1 ? '<div class="pd-thumbs">' + media.map(function (src, i) {
+        return '<div class="pd-thumb' + (i === 0 ? " active" : "") + '" data-act="thumb" data-src="' + src + '">' + mediaTag(src, d.item.name) + '</div>';
+    }).join("") + '</div>' : "";
+    var inCart = !!cartFind(key);
+
+    box.innerHTML =
+        '<div class="pd-wrap">' +
+            '<div class="pd-gallery' + (media.length > 1 ? "" : " single") + '">' + thumbs +
+                '<div class="pd-main" id="pd-main">' + mediaTag(media[0], d.item.name, true) + '</div>' +
+            '</div>' +
+            '<div class="pd-info">' +
+                '<div class="pd-brand">PAMO • ' + escH(d.catTitle) + '</div>' +
+                '<h2 class="pd-name">' + escH(d.item.name) + '</h2>' +
+                '<span class="pd-rating">' + d.item.rating + ' <b>★</b> Rating</span>' +
+                '<div class="pd-price">' + escH(d.item.price) + '</div>' +
+                '<div class="pd-tax">inclusive of all taxes</div>' +
+                '<div class="pd-actions">' +
+                    '<button type="button" class="btn-alt" data-act="addcart" data-key="' + key + '">' + (inCart ? "Go to Cart ›" : "Add to Cart") + '</button>' +
+                    '<button type="button" class="btn-main" data-act="buynow" data-key="' + key + '">Buy Now</button>' +
+                    '<button type="button" class="tb-icon pd-heart' + (isWished(key) ? " wished" : "") + '" data-act="pdwish" data-key="' + key + '" aria-label="Wishlist">' + ICON_HEART + '</button>' +
+                '</div>' +
+                '<ul class="pd-points">' +
+                    '<li>100% handcrafted by tribal artisans</li>' +
+                    '<li>Every piece is unique, small variations are natural</li>' +
+                    '<li>UPI, Card and Cash on Delivery available</li>' + '<li>7-day return for damaged or wrong items</li>' +
+                '</ul>' +
+                '<button type="button" class="pd-morecat" data-act="morecat" data-cat="' + d.cat + '">View more in ' + escH(d.catTitle) + ' ›</button>' +
+            '</div>' +
+        '</div>' + relatedHTML(d);
+}
+
+/* ---------- CART PAGE ---------- */
+var cartSel = {};
+function renderCart() {
+    var box = el("cart-content");
+    el("cart-sub").textContent = cart.length + (cart.length === 1 ? " item" : " items");
+    if (!cart.length) {
+        box.innerHTML = '<div class="empty-box"><h3>Your cart is empty</h3><p>Add some handcrafted treasures to your cart.</p>' +
+            '<button type="button" class="btn-main" data-act="home">Continue Shopping</button></div>';
+        return;
+    }
+    var total = 0, count = 0;
+    var itemsHTML = cart.map(function (c) {
+        var d = getItem(c.key); if (!d) return "";
+        var on = cartSel[c.key] !== false;
+        if (on) { total += d.price * c.qty; count += c.qty; }
+        return '<div class="cart-item">' +
+            '<div class="cart-thumb" data-act="open" data-key="' + c.key + '">' + mediaTag(d.item.media[0], d.item.name) + '</div>' +
+            '<div>' +
+                '<label class="sel-row"><input type="checkbox" data-act="cartsel" data-key="' + c.key + '"' + (on ? ' checked' : '') + '> Select</label>' +
+                '<div class="product-brand">PAMO • ' + escH(d.catTitle) + '</div>' +
+                '<div class="cart-name" data-act="open" data-key="' + c.key + '">' + escH(d.item.name) + '</div>' +
+                '<div class="cart-price">' + money(d.price * c.qty) + '</div>' +
+                '<div class="qty-row"><span>Qty:</span>' +
+                    '<button type="button" class="qty-btn" data-act="dec" data-key="' + c.key + '">−</button>' +
+                    '<b>' + c.qty + '</b>' +
+                    '<button type="button" class="qty-btn" data-act="inc" data-key="' + c.key + '">+</button></div>' +
+                '<div class="cart-btns">' +
+                    '<button type="button" class="btn-main" data-act="buycart" data-key="' + c.key + '">Buy Now</button>' +
+                    '<button type="button" class="btn-alt" data-act="remove" data-key="' + c.key + '">Remove</button>' +
+                '</div>' +
+            '</div></div>';
+    }).join("");
+
+    box.innerHTML = '<div class="cart-wrap"><div>' + itemsHTML + '</div>' +
+        '<div class="sum-box"><h3>PRICE DETAILS</h3>' +
+            '<div class="sum-row"><span>Total (' + count + ' items)</span><span>' + money(total) + '</span></div>' +
+            '<div class="sum-row"><span>Delivery</span><span class="sum-free">FREE</span></div>' +
+            '<div class="sum-row total"><span>Total Amount</span><span>' + money(total) + '</span></div>' +
+            '<button type="button" class="btn-main" style="width:100%;margin-top:12px" data-act="buysel">' + (cart.every(function (c) { return cartSel[c.key] !== false; }) ? 'Buy All' : 'Buy Selected') + ' (' + count + (count === 1 ? ' item)' : ' items)') + '</button>' +
+            '<p style="font-size:13px;font-style:italic;margin-top:10px">Tick the items you want and buy them together, or use Buy Now under a single item.</p>' +
+        '</div></div>';
+}
+
+/* ---------- CHECKOUT / PAYMENT PAGE ---------- */
+var checkoutItems = [];
+
+function startCheckout(items) {
+    if (!user) { requireLogin({ type: "buy", items: items }); return; }
+    checkoutItems = items;
+    current = { view: current.view, param: current.param };
+    showPage("checkout", "co" + Date.now());
+}
+
+function renderCheckout() {
+    var total = 0;
+    var list = checkoutItems.map(function (c) {
+        var d = getItem(c.key); if (!d) return "";
+        total += d.price * c.qty;
+        return '<div class="sum-item"><div class="cart-thumb">' + mediaTag(d.item.media[0], d.item.name) + '</div>' +
+            '<div style="flex:1"><b>' + escH(d.item.name) + '</b><br>Qty ' + c.qty + '</div><b>' + money(d.price * c.qty) + '</b></div>';
+    }).join("");
+
+    el("co-content").innerHTML =
+    '<div class="co-wrap"><div>' +
+
+      '<div class="co-sec"><h3><span class="co-num">1</span> MY PROFILE</h3><div class="co-grid">' +
+        '<div class="co-field full"><label>Full Name</label><input class="co-input" id="co-name" type="text" placeholder="Your name" value="' + escH(user ? user.name : "") + '" readonly></div>' +
+        '<div class="co-field"><label>Mobile Number</label><input class="co-input" id="co-mobile" type="tel" maxlength="10" placeholder="10 digit mobile number" value="' + escH(user ? user.mobile : "") + '" readonly></div>' +
+        '<div class="co-field"><label>Email</label><input class="co-input" id="co-email" type="email" placeholder="you@example.com" value="' + escH(user ? user.email : "") + '" readonly></div>' +
+      '</div></div>' +
+
+      '<div class="co-sec"><h3><span class="co-num">2</span> DELIVERY ADDRESS</h3><div class="co-grid">' +
+        '<div class="co-field"><label>Pincode</label><input class="co-input" id="co-pin" type="tel" maxlength="6" placeholder="6 digit pincode"></div>' +
+        '<div class="co-field"><label>City / District</label><input class="co-input" id="co-city" type="text"></div>' +
+        '<div class="co-field full"><label>House No, Building, Street</label><input class="co-input" id="co-addr" type="text"></div>' +
+        '<div class="co-field"><label>Locality / Area</label><input class="co-input" id="co-area" type="text"></div>' +
+        '<div class="co-field"><label>State</label><input class="co-input" id="co-state" type="text"></div>' +
+        '<div class="co-field full"><label>Address Type</label><div class="addr-type">' +
+            '<label><input type="radio" name="addr-type" value="Home" checked> Home</label>' +
+            '<label><input type="radio" name="addr-type" value="Work"> Work</label></div></div>' +
+      '</div></div>' +
+
+      '<div class="co-sec"><h3><span class="co-num">3</span> PAYMENT OPTIONS</h3>' +
+        '<div class="pay-opt active" data-pay="upi"><label class="pay-head"><input type="radio" name="pay" value="upi" checked> UPI (GPay, PhonePe, Paytm)</label>' +
+          '<div class="pay-body"><div class="upi-apps">' +
+            '<button type="button" class="upi-app active" data-act="upiapp">Google Pay</button>' +
+            '<button type="button" class="upi-app" data-act="upiapp">PhonePe</button>' +
+            '<button type="button" class="upi-app" data-act="upiapp">Paytm</button>' +
+            '<button type="button" class="upi-app" data-act="upiapp">BHIM</button></div>' +
+            '<div class="co-field"><label>Enter UPI ID</label><input class="co-input" id="co-upi" type="text" placeholder="example@okhdfcbank"></div></div></div>' +
+        '<div class="pay-opt" data-pay="card"><label class="pay-head"><input type="radio" name="pay" value="card"> Credit / Debit Card</label>' +
+          '<div class="pay-body"><div class="co-grid">' +
+            '<div class="co-field full"><label>Card Number</label><input class="co-input" id="co-card" type="tel" maxlength="19" placeholder="1234 5678 9012 3456"></div>' +
+            '<div class="co-field full"><label>Name on Card</label><input class="co-input" id="co-cname" type="text"></div>' +
+            '<div class="co-field"><label>Expiry (MM/YY)</label><input class="co-input" id="co-exp" type="text" maxlength="5" placeholder="MM/YY"></div>' +
+            '<div class="co-field"><label>CVV</label><input class="co-input" id="co-cvv" type="password" maxlength="4" placeholder="•••"></div>' +
+          '</div></div></div>' +
+        '<div class="pay-opt" data-pay="cod"><label class="pay-head"><input type="radio" name="pay" value="cod"> Cash on Delivery</label>' +
+          '<div class="pay-body"><p>Pay in cash when your order is delivered.</p></div></div>' +
+      '</div>' +
+
+      '<p class="ret-note">↩ 7-day return for damaged or wrong items. Full details are in the Return Policy on our home page.</p>' +
+      '<button type="button" class="btn-main place-btn" data-act="place">PLACE ORDER</button>' +
+
+    '</div>' +
+    '<div class="sum-box"><h3>ORDER SUMMARY</h3>' + list +
+        '<div class="sum-row" style="margin-top:8px"><span>Delivery</span><span class="sum-free">FREE</span></div>' +
+        '<div class="sum-row total"><span>Amount Payable</span><span>' + money(total) + '</span></div></div>' +
+    '</div>';
+
+    el("co-content").querySelectorAll('input[name="pay"]').forEach(function (r) {
+        r.addEventListener("change", function () {
+            el("co-content").querySelectorAll(".pay-opt").forEach(function (o) {
+                o.classList.toggle("active", o.dataset.pay === r.value);
+            });
+        });
+    });
+}
+
+function val(id) { return el(id).value.trim(); }
+function fail(msg, id) { alert(msg); if (id) el(id).focus(); return false; }
+
+function validateCheckout() {
+    if (val("co-name").length < 2) return fail("Please enter your full name.", "co-name");
+    if (!/^[6-9]\d{9}$/.test(val("co-mobile"))) return fail("Please enter a valid 10 digit mobile number.", "co-mobile");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("co-email"))) return fail("Please enter a valid email address.", "co-email");
+    if (!/^\d{6}$/.test(val("co-pin"))) return fail("Please enter a valid 6 digit pincode.", "co-pin");
+    if (val("co-addr").length < 3) return fail("Please enter your house no / street.", "co-addr");
+    if (val("co-area").length < 2) return fail("Please enter your locality / area.", "co-area");
+    if (val("co-city").length < 2) return fail("Please enter your city.", "co-city");
+    if (val("co-state").length < 2) return fail("Please enter your state.", "co-state");
+
+    var pay = document.querySelector('input[name="pay"]:checked').value;
+    if (pay === "upi" && !/^[\w.\-]{2,}@[a-zA-Z]{2,}$/.test(val("co-upi"))) return fail("Please enter a valid UPI ID (example@okhdfcbank).", "co-upi");
+    if (pay === "card") {
+        if (val("co-card").replace(/\s/g, "").length < 15) return fail("Please enter a valid card number.", "co-card");
+        if (val("co-cname").length < 2) return fail("Please enter the name on card.", "co-cname");
+        if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(val("co-exp"))) return fail("Please enter expiry as MM/YY.", "co-exp");
+        if (!/^\d{3,4}$/.test(val("co-cvv"))) return fail("Please enter a valid CVV.", "co-cvv");
+    }
+    return true;
+}
+
+function placeOrder() {
+    if (!validateCheckout()) return;
+    checkoutItems.forEach(function (c) { cartRemove(c.key); });
+    checkoutItems = [];
+    alert("Order placed successfully! 🎉\nThank you for shopping with PAMO.");
+    goHome();
+}
+
+/* ---------- one click handler for all the new buttons ---------- */
+document.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-act]");
+    if (!t) return;
+    var act = t.dataset.act, key = t.dataset.key;
+
+    if (act === "home") goHome();
+    else if (act === "user") { if (user) openProfile(); else openLogin(); }
+    else if (act === "back") goBack();
+    else if (act === "wishlist") showPage("wishlist");
+    else if (act === "cart") showPage("cart");
+    else if (act === "open") showPage("product", key);
+    else if (act === "unwish") { e.stopPropagation(); toggleWish(key); renderWishlist(); }
+    else if (act === "tocart") {
+        e.stopPropagation();
+        if (cartFind(key)) showPage("cart"); else { cartAdd(key); renderWishlist(); }
+    }
+    else if (act === "addcart") {
+        if (cartFind(key)) showPage("cart");
+        else { if (cartAdd(key)) t.textContent = "Go to Cart ›"; }
+    }
+    else if (act === "buynow") startCheckout([{ key: key, qty: 1 }]);
+    else if (act === "pdwish") { toggleWish(key); t.classList.toggle("wished", isWished(key)); }
+    else if (act === "morecat") { stack.push(current); openCategoryPage(t.dataset.cat); }
+    else if (act === "thumb") {
+        el("pd-main").innerHTML = mediaTag(t.dataset.src, "", true);
+        document.querySelectorAll(".pd-thumb").forEach(function (x) { x.classList.toggle("active", x === t); });
+    }
+    else if (act === "inc" || act === "dec") {
+        var c = cartFind(key);
+        if (c) { c.qty = Math.max(1, Math.min(10, c.qty + (act === "inc" ? 1 : -1))); save(); renderCart(); }
+    }
+    else if (act === "remove") { cartRemove(key); renderCart(); toast("Removed from cart"); }
+    else if (act === "cartsel") { cartSel[key] = t.checked; renderCart(); }
+    else if (act === "buysel") {
+        var picked = cart.filter(function (c) { return cartSel[c.key] !== false; }).map(function (c) { return { key: c.key, qty: c.qty }; });
+        if (!picked.length) alert("Please select at least one item."); else startCheckout(picked);
+    }
+    else if (act === "buycart") {
+        var f = cartFind(key);
+        if (f) startCheckout([{ key: key, qty: f.qty }]);
+    }
+    else if (act === "upiapp") {
+        document.querySelectorAll(".upi-app").forEach(function (x) { x.classList.toggle("active", x === t); });
+    }
+    else if (act === "place") placeOrder();
+    else if (act === "cam") openCamera();
+    else if (act === "upload") el("photo-file").click();
+    else if (act === "orders") showPage("orders");
+    else if (act === "orderopen") showPage("order", key);
+    else if (act === "logout") doLogout();
+});
+
+
+/* =========================================================
+   LOGIN (OTP) / PROFILE / LOGIN-REQUIRED ACTIONS
+========================================================= */
+var STORE_U = "pamo_user";
+var user = null;
+try { var su = JSON.parse(localStorage.getItem(STORE_U)); if (su && su.mobile) user = su; } catch (e) {}
+/* v4: not logged in -> wishlist & cart must look empty (saved data stays safe in storage) */
+if (!user) { wishlist = []; cart = []; }
+
+var pending = null, otpCode = null, otpMobile = null, verified = false;
+
+var lgModal = el("login-modal"), lgName = el("lg-name"), lgEmail = el("lg-email"), lgMobile = el("lg-mobile");
+var lgHint = el("lg-hint"), lgOtpBox = el("lg-otp-box"), lgOtp = el("lg-otp"), lgVerify = el("lg-verify");
+var lgOtpMsg = el("lg-otp-msg"), lgOtpDemo = el("lg-otp-demo"), lgLogin = el("lg-login");
+var okModal = el("success-modal"), profModal = el("profile-modal");
+
+var loginLink = document.querySelector('.header-icons a[href="#login"]');
+var loginLinkSvg = loginLink ? loginLink.querySelector("svg").outerHTML : "";
+
+function hdAvatar() {
+    var s = document.createElement("span"); s.className = "hd-av";
+    if (user && user.photo) s.style.backgroundImage = 'url("' + user.photo + '")';
+    else s.textContent = (user && user.name) ? user.name.trim().charAt(0).toUpperCase() : "";
+    return s;
+}
+function updateHeaderUser() {
+    if (loginLink) {
+        loginLink.innerHTML = user ? "" : loginLinkSvg;
+        if (user) loginLink.appendChild(hdAvatar());
+        loginLink.appendChild(document.createTextNode(user ? "Profile" : "Login"));
+    }
+    document.querySelectorAll('[data-act="user"]').forEach(function (b) {
+        b.title = user ? "My Profile" : "Login";
+        b.innerHTML = user ? "" : ICON_USER;
+        if (user) b.appendChild(hdAvatar());
+    });
+}
+
+function okName()   { return lgName.value.trim().length >= 2; }
+function okEmail()  { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lgEmail.value.trim()); }
+function okMobile() { return /^[6-9]\d{9}$/.test(lgMobile.value.trim()); }
+
+function resetOtp() {
+    otpCode = null; otpMobile = null; verified = false;
+    lgOtp.value = ""; lgOtp.disabled = false;
+    lgVerify.disabled = false; lgVerify.textContent = "Verify";
+    lgOtpMsg.textContent = ""; lgOtpMsg.className = "otp-msg"; lgOtpDemo.textContent = "";
+    lgOtpBox.style.display = "none";
+    lgLogin.disabled = true;
+}
+
+function openLogin() {
+    lgName.value = ""; lgEmail.value = ""; lgMobile.value = ""; lgHint.textContent = "";
+    resetOtp();
+    el("lg-terms").checked = false;
+    el("login-sub").textContent = pending ? "Please login to continue" : "Enter your details to continue";
+    lgModal.classList.add("open"); lgModal.setAttribute("aria-hidden", "false");
+    setTimeout(function () { lgName.focus(); }, 50);
+}
+function closeLogin() {
+    lgModal.classList.remove("open"); lgModal.setAttribute("aria-hidden", "true");
+    pending = null;
+}
+function requireLogin(action) {
+    pending = action;
+    var msg = action.type === "wish" ? "Please login to add this item to your Wishlist."
+            : action.type === "cart" ? "Please login to add this item to your Cart."
+            : "Please login to continue to payment.";
+    alert(msg);
+    openLogin();
+}
+
+function sendOtp() {
+    otpMobile = lgMobile.value.trim();
+    otpCode = String(Math.floor(100000 + Math.random() * 900000));
+    verified = false;
+    lgOtp.value = ""; lgOtp.disabled = false;
+    lgVerify.disabled = false; lgVerify.textContent = "Verify";
+    lgLogin.disabled = true;
+    lgOtpBox.style.display = "block";
+    lgOtpMsg.className = "otp-msg"; lgOtpMsg.textContent = "OTP sent to +91 " + otpMobile.slice(0, 2) + "XXXXXX" + otpMobile.slice(-2);
+    /* DEMO MODE: no SMS server here, so the OTP is shown on screen. Connect an SMS API later and remove this line. */
+    lgOtpDemo.textContent = "Demo mode – your OTP is " + otpCode;
+    lgHint.textContent = "";
+    lgOtp.focus();
+}
+
+function maybeSendOtp() {
+    var m = lgMobile.value.trim();
+    if (verified) return;
+    if (m.length < 10) { if (otpMobile) resetOtp(); lgHint.textContent = ""; return; }
+    if (!okMobile()) { resetOtp(); lgHint.textContent = "Enter a valid 10 digit mobile number."; return; }
+    if (!okName() || !okEmail()) { lgHint.textContent = "Enter your name and a valid email – OTP will be sent automatically."; return; }
+    if (otpMobile === m && otpCode) return;
+    sendOtp();
+}
+
+[lgName, lgEmail].forEach(function (inp) {
+    inp.addEventListener("input", function () {
+        if (verified) resetOtp();
+        maybeSendOtp();
+    });
+});
+lgMobile.addEventListener("input", function () {
+    lgMobile.value = lgMobile.value.replace(/\D/g, "").slice(0, 10);
+    if (verified || (otpMobile && otpMobile !== lgMobile.value)) resetOtp();
+    maybeSendOtp();
+});
+lgOtp.addEventListener("input", function () { lgOtp.value = lgOtp.value.replace(/\D/g, "").slice(0, 6); });
+lgOtp.addEventListener("keydown", function (e) { if (e.key === "Enter") lgVerify.click(); });
+
+lgVerify.addEventListener("click", function () {
+    if (!otpCode) return;
+    if (lgOtp.value.length !== 6) { lgOtpMsg.className = "otp-msg err"; lgOtpMsg.textContent = "Enter the 6 digit OTP."; return; }
+    if (lgOtp.value === otpCode) {
+        verified = true;
+        lgOtp.disabled = true; lgVerify.disabled = true; lgVerify.textContent = "Verified ✓";
+        lgOtpMsg.className = "otp-msg ok"; lgOtpMsg.textContent = "✓ Mobile number verified";
+        lgOtpDemo.textContent = "";
+        lgLogin.disabled = false;
+    } else {
+        lgOtpMsg.className = "otp-msg err"; lgOtpMsg.textContent = "Wrong OTP. Please try again.";
+    }
+});
+el("lg-resend").addEventListener("click", function () {
+    if (okMobile()) { sendOtp(); toast("New OTP generated"); }
+});
+
+function refreshAfterLogin() {
+    updateHeaderUser(); updateBadges();
+    if (current.view === "category") {
+        productsGrid.querySelectorAll(".product-card").forEach(function (card, i) {
+            var k = current.param + ":" + i;
+            var h = card.querySelector(".wish-btn"); if (h) h.classList.toggle("wished", isWished(k));
+            var b = card.querySelector(".card-cart-btn");
+            if (b) { var inC = !!cartFind(k); b.textContent = inC ? "Go to Cart ›" : "Add to Cart"; b.classList.toggle("in-cart", inC); }
+        });
+    } else if (current.view === "product") { renderProduct(current.param); }
+}
+
+lgLogin.addEventListener("click", function () {
+    if (!verified) return;
+    if (!el("lg-terms").checked) { alert("Please accept the Terms of Use & Privacy Policy and confirm that you are above 18 years old to continue."); return; }
+    user = { name: lgName.value.trim(), email: lgEmail.value.trim(), mobile: lgMobile.value.trim() };
+    try { localStorage.setItem(STORE_U, JSON.stringify(user)); } catch (e) {}
+    wishlist = load(STORE_W); cart = load(STORE_C);   /* v4: bring saved items back after login */
+
+    var action = pending; pending = null;
+    lgModal.classList.remove("open"); lgModal.setAttribute("aria-hidden", "true");
+
+    if (action && action.type === "buy") {          /* Buy Now -> go straight to payment */
+        updateHeaderUser(); toast("Logged in successfully");
+        startCheckout(action.items);
+        return;
+    }
+    var msg = "Your details are saved and you are logged in.";
+    if (action && action.type === "wish") { if (!isWished(action.key)) toggleWish(action.key); msg = "Saved successfully! Item added to your Wishlist ♥"; }
+    if (action && action.type === "cart") { cartAdd(action.key); msg = "Saved successfully! Item added to your Cart 🛒"; }
+    refreshAfterLogin();
+    el("success-msg").textContent = msg;
+    okModal.classList.add("open"); okModal.setAttribute("aria-hidden", "false");
+});
+
+el("success-continue").addEventListener("click", function () {
+    okModal.classList.remove("open"); okModal.setAttribute("aria-hidden", "true");
+    goHome();
+    setTimeout(function () { var sh = el("shop"); if (sh) sh.scrollIntoView({ behavior: "smooth" }); }, 60);
+});
+
+function openProfile() { if (!user) return; showPage("profile"); }
+function closeProfile() { profModal.classList.remove("open"); profModal.setAttribute("aria-hidden", "true"); }
+el("profile-close").addEventListener("click", closeProfile);
+el("prof-close2").addEventListener("click", closeProfile);
+el("prof-logout").addEventListener("click", function () {
+    user = null; wishlist = []; cart = [];
+    try { localStorage.removeItem(STORE_U); } catch (e) {}
+    closeProfile(); refreshAfterLogin(); toast("Logged out");
+});
+el("login-close").addEventListener("click", closeLogin);
+lgModal.addEventListener("click", function (e) { if (e.target === lgModal) closeLogin(); });
+profModal.addEventListener("click", function (e) { if (e.target === profModal) closeProfile(); });
+document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (lgModal.classList.contains("open")) closeLogin();
+    if (profModal.classList.contains("open")) closeProfile();
+});
+
+/* header "Login" link -> login page, or "Profile" when logged in */
+if (loginLink) {
+    loginLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (user) openProfile(); else openLogin();
+    });
+}
+updateHeaderUser();
+
+
+/* =========================================================
+   v3: PHOTO, STATE/DISTRICT DROPDOWNS, PROFILE PAGE, ORDERS,
+       FEES, CELEBRATION
+========================================================= */
+viewIds.profile = "profile-view"; viewIds.orders = "orders-view"; viewIds.order = "order-view";
+
+var STORE_O = "pamo_orders", orders = [];
+try { var so = JSON.parse(localStorage.getItem(STORE_O)); if (Array.isArray(so)) orders = so; } catch (e) {}
+function saveOrders() { try { localStorage.setItem(STORE_O, JSON.stringify(orders)); } catch (e) {} }
+function saveUser()   { try { localStorage.setItem(STORE_U, JSON.stringify(user)); } catch (e) {} }
+function myOrders()   { return user ? orders.filter(function (o) { return o.mobile === user.mobile; }) : []; }
+function fmtDate(ts)  { return new Date(ts).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }); }
+
+/* ---------- fees ---------- */
+var PLATFORM_FEE = 9, DELIVERY_FEE = 49, FREE_DELIVERY_ABOVE = 499;
+function calc(items) {
+    var sub = 0, n = 0;
+    items.forEach(function (c) { var d = getItem(c.key); if (d) { sub += d.price * c.qty; n += c.qty; } });
+    var first = myOrders().length === 0;
+    var del = (first || sub >= FREE_DELIVERY_ABOVE) ? 0 : DELIVERY_FEE;
+    return { sub: sub, n: n, first: first, plat: PLATFORM_FEE, del: del, total: sub + PLATFORM_FEE + del };
+}
+function feeRows(f) {
+    return '<div class="sum-row" style="margin-top:8px"><span>Price (' + f.n + (f.n === 1 ? ' item)' : ' items)') + '</span><span>' + money(f.sub) + '</span></div>' +
+        '<div class="sum-row"><span>Platform Fee</span><span>' + money(f.plat) + '</span></div>' +
+        '<div class="sum-row"><span>Delivery Charges</span>' + (f.del ? '<span>' + money(f.del) + '</span>' : '<span class="sum-free"><s>' + money(DELIVERY_FEE) + '</s>FREE</span>') + '</div>' +
+        (f.first ? '<div class="first-note">🎁 First order – FREE delivery applied!</div>'
+                 : (f.del ? '<div style="font-size:12px;font-style:italic">Free delivery on orders above ' + money(FREE_DELIVERY_ABOVE) + '</div>' : '')) +
+        '<div class="sum-row total"><span>Amount Payable</span><span>' + money(f.total) + '</span></div>';
+}
+
+/* ---------- photo: camera + upload ---------- */
+function paintAvatars() {
+    document.querySelectorAll(".js-avatar").forEach(function (a) {
+        if (user && user.photo) { a.style.backgroundImage = 'url("' + user.photo + '")'; a.textContent = ""; }
+        else { a.style.backgroundImage = ""; a.textContent = user ? user.name.charAt(0) : ""; }
+    });
+    updateHeaderUser();
+}
+function photoButtons() {
+    return '<button type="button" class="pf-btn" data-act="cam">📷 Take Photo</button>' +
+           '<button type="button" class="pf-btn" data-act="upload">🖼 Upload Photo</button>';
+}
+function setPhoto(src, w, h) {
+    var m = Math.min(w, h), c = document.createElement("canvas");
+    c.width = c.height = 256;
+    c.getContext("2d").drawImage(src, (w - m) / 2, (h - m) / 2, m, m, 0, 0, 256, 256);
+    user.photo = c.toDataURL("image/jpeg", 0.85);
+    saveUser(); paintAvatars(); toast("Photo saved ✓");
+}
+var fileIn = document.createElement("input");
+fileIn.type = "file"; fileIn.accept = "image/*"; fileIn.id = "photo-file"; fileIn.style.display = "none";
+document.body.appendChild(fileIn);
+fileIn.addEventListener("change", function () {
+    var f = fileIn.files[0]; fileIn.value = "";
+    if (!f || !user) return;
+    if (!/^image\//.test(f.type)) { alert("Please choose an image file."); return; }
+    var r = new FileReader();
+    r.onload = function () {
+        var img = new Image();
+        img.onload = function () { setPhoto(img, img.naturalWidth, img.naturalHeight); };
+        img.onerror = function () { alert("Could not read this image."); };
+        img.src = r.result;
+    };
+    r.readAsDataURL(f);
+});
+
+var camModal = document.createElement("div");
+camModal.className = "auth-modal"; camModal.id = "cam-modal";
+camModal.innerHTML = '<div class="auth-card"><button type="button" class="auth-close" id="cam-x" aria-label="Close">×</button>' +
+    '<h2>Take Photo</h2><p class="auth-sub">Look at the camera and press Capture</p><video id="cam-video" autoplay playsinline muted></video>' +
+    '<div class="prof-actions"><button type="button" class="btn-alt" id="cam-cancel">Cancel</button><button type="button" class="btn-main" id="cam-snap">Capture</button></div></div>';
+document.body.appendChild(camModal);
+var camStream = null, camVideo = el("cam-video");
+function closeCamera() {
+    if (camStream) { camStream.getTracks().forEach(function (t) { t.stop(); }); camStream = null; }
+    camVideo.srcObject = null; camModal.classList.remove("open");
+}
+function openCamera() {
+    if (!user) return;
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { alert("Camera is not available in this browser. Please use Upload Photo."); return; }
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: "user" }, audio: false }).then(function (st) {
+        camStream = st; camVideo.srcObject = st; camModal.classList.add("open");
+    }).catch(function () { alert("Camera access was blocked or no camera found. Please allow camera access, or use Upload Photo."); });
+}
+el("cam-x").addEventListener("click", closeCamera);
+el("cam-cancel").addEventListener("click", closeCamera);
+el("cam-snap").addEventListener("click", function () {
+    if (!camVideo.videoWidth) return;
+    setPhoto(camVideo, camVideo.videoWidth, camVideo.videoHeight); closeCamera();
+});
+
+/* ---------- India states & districts (type to search) ---------- */
+var GEO = {};
+"Andhra Pradesh|Alluri Sitharama Raju,Anakapalli,Ananthapuramu,Annamayya,Bapatla,Chittoor,Dr. B.R. Ambedkar Konaseema,East Godavari,Eluru,Guntur,Kakinada,Krishna,Kurnool,Nandyal,NTR,Palnadu,Parvathipuram Manyam,Prakasam,Sri Potti Sriramulu Nellore,Sri Sathya Sai,Srikakulam,Tirupati,Visakhapatnam,Vizianagaram,West Godavari,YSR Kadapa;Arunachal Pradesh|Anjaw,Changlang,Dibang Valley,East Kameng,East Siang,Kamle,Kra Daadi,Kurung Kumey,Lepa Rada,Lohit,Longding,Lower Dibang Valley,Lower Siang,Lower Subansiri,Namsai,Pakke-Kessang,Papum Pare,Shi Yomi,Siang,Tawang,Tirap,Upper Siang,Upper Subansiri,West Kameng,West Siang;Assam|Baksa,Barpeta,Biswanath,Bongaigaon,Cachar,Charaideo,Chirang,Darrang,Dhemaji,Dhubri,Dibrugarh,Dima Hasao,Goalpara,Golaghat,Hailakandi,Hojai,Jorhat,Kamrup,Kamrup Metropolitan,Karbi Anglong,Karimganj,Kokrajhar,Lakhimpur,Majuli,Morigaon,Nagaon,Nalbari,Sivasagar,Sonitpur,South Salmara-Mankachar,Tinsukia,Udalguri,West Karbi Anglong;Bihar|Araria,Arwal,Aurangabad,Banka,Begusarai,Bhagalpur,Bhojpur,Buxar,Darbhanga,East Champaran,Gaya,Gopalganj,Jamui,Jehanabad,Kaimur,Katihar,Khagaria,Kishanganj,Lakhisarai,Madhepura,Madhubani,Munger,Muzaffarpur,Nalanda,Nawada,Patna,Purnia,Rohtas,Saharsa,Samastipur,Saran,Sheikhpura,Sheohar,Sitamarhi,Siwan,Supaul,Vaishali,West Champaran;Chhattisgarh|Balod,Baloda Bazar,Balrampur,Bastar,Bemetara,Bijapur,Bilaspur,Dantewada,Dhamtari,Durg,Gariaband,Gaurela-Pendra-Marwahi,Janjgir-Champa,Jashpur,Kabirdham,Kanker,Kondagaon,Korba,Koriya,Mahasamund,Mungeli,Narayanpur,Raigarh,Raipur,Rajnandgaon,Sukma,Surajpur,Surguja;Goa|North Goa,South Goa;Gujarat|Ahmedabad,Amreli,Anand,Aravalli,Banaskantha,Bharuch,Bhavnagar,Botad,Chhota Udaipur,Dahod,Dang,Devbhoomi Dwarka,Gandhinagar,Gir Somnath,Jamnagar,Junagadh,Kheda,Kutch,Mahisagar,Mehsana,Morbi,Narmada,Navsari,Panchmahal,Patan,Porbandar,Rajkot,Sabarkantha,Surat,Surendranagar,Tapi,Vadodara,Valsad;Haryana|Ambala,Bhiwani,Charkhi Dadri,Faridabad,Fatehabad,Gurugram,Hisar,Jhajjar,Jind,Kaithal,Karnal,Kurukshetra,Mahendragarh,Nuh,Palwal,Panchkula,Panipat,Rewari,Rohtak,Sirsa,Sonipat,Yamunanagar;Himachal Pradesh|Bilaspur,Chamba,Hamirpur,Kangra,Kinnaur,Kullu,Lahaul and Spiti,Mandi,Shimla,Sirmaur,Solan,Una;Jharkhand|Bokaro,Chatra,Deoghar,Dhanbad,Dumka,East Singhbhum,Garhwa,Giridih,Godda,Gumla,Hazaribagh,Jamtara,Khunti,Koderma,Latehar,Lohardaga,Pakur,Palamu,Ramgarh,Ranchi,Sahibganj,Seraikela Kharsawan,Simdega,West Singhbhum;Karnataka|Bagalkot,Ballari,Belagavi,Bengaluru Rural,Bengaluru Urban,Bidar,Chamarajanagar,Chikkaballapur,Chikkamagaluru,Chitradurga,Dakshina Kannada,Davanagere,Dharwad,Gadag,Hassan,Haveri,Kalaburagi,Kodagu,Kolar,Koppal,Mandya,Mysuru,Raichur,Ramanagara,Shivamogga,Tumakuru,Udupi,Uttara Kannada,Vijayanagara,Vijayapura,Yadgir;Kerala|Alappuzha,Ernakulam,Idukki,Kannur,Kasaragod,Kollam,Kottayam,Kozhikode,Malappuram,Palakkad,Pathanamthitta,Thiruvananthapuram,Thrissur,Wayanad;Madhya Pradesh|Agar Malwa,Alirajpur,Anuppur,Ashoknagar,Balaghat,Barwani,Betul,Bhind,Bhopal,Burhanpur,Chhatarpur,Chhindwara,Damoh,Datia,Dewas,Dhar,Dindori,Guna,Gwalior,Harda,Indore,Jabalpur,Jhabua,Katni,Khandwa,Khargone,Mandla,Mandsaur,Morena,Narmadapuram,Narsinghpur,Neemuch,Niwari,Panna,Raisen,Rajgarh,Ratlam,Rewa,Sagar,Satna,Sehore,Seoni,Shahdol,Shajapur,Sheopur,Shivpuri,Sidhi,Singrauli,Tikamgarh,Ujjain,Umaria,Vidisha;Maharashtra|Ahmednagar,Akola,Amravati,Beed,Bhandara,Buldhana,Chandrapur,Chhatrapati Sambhajinagar,Dharashiv,Dhule,Gadchiroli,Gondia,Hingoli,Jalgaon,Jalna,Kolhapur,Latur,Mumbai City,Mumbai Suburban,Nagpur,Nanded,Nandurbar,Nashik,Palghar,Parbhani,Pune,Raigad,Ratnagiri,Sangli,Satara,Sindhudurg,Solapur,Thane,Wardha,Washim,Yavatmal;Manipur|Bishnupur,Chandel,Churachandpur,Imphal East,Imphal West,Jiribam,Kakching,Kamjong,Kangpokpi,Noney,Pherzawl,Senapati,Tamenglong,Tengnoupal,Thoubal,Ukhrul;Meghalaya|East Garo Hills,East Jaintia Hills,East Khasi Hills,North Garo Hills,Ri Bhoi,South Garo Hills,South West Garo Hills,South West Khasi Hills,West Garo Hills,West Jaintia Hills,West Khasi Hills;Mizoram|Aizawl,Champhai,Hnahthial,Khawzawl,Kolasib,Lawngtlai,Lunglei,Mamit,Saiha,Saitual,Serchhip;Nagaland|Chumoukedima,Dimapur,Kiphire,Kohima,Longleng,Mokokchung,Mon,Noklak,Peren,Phek,Tuensang,Wokha,Zunheboto;Odisha|Angul,Balangir,Balasore,Bargarh,Bhadrak,Boudh,Cuttack,Deogarh,Dhenkanal,Gajapati,Ganjam,Jagatsinghpur,Jajpur,Jharsuguda,Kalahandi,Kandhamal,Kendrapara,Kendujhar,Khordha,Koraput,Malkangiri,Mayurbhanj,Nabarangpur,Nayagarh,Nuapada,Puri,Rayagada,Sambalpur,Subarnapur,Sundargarh;Punjab|Amritsar,Barnala,Bathinda,Faridkot,Fatehgarh Sahib,Fazilka,Ferozepur,Gurdaspur,Hoshiarpur,Jalandhar,Kapurthala,Ludhiana,Malerkotla,Mansa,Moga,Mohali,Muktsar,Pathankot,Patiala,Rupnagar,Sangrur,Shaheed Bhagat Singh Nagar,Tarn Taran;Rajasthan|Ajmer,Alwar,Banswara,Baran,Barmer,Bharatpur,Bhilwara,Bikaner,Bundi,Chittorgarh,Churu,Dausa,Dholpur,Dungarpur,Hanumangarh,Jaipur,Jaisalmer,Jalore,Jhalawar,Jhunjhunu,Jodhpur,Karauli,Kota,Nagaur,Pali,Pratapgarh,Rajsamand,Sawai Madhopur,Sikar,Sirohi,Sri Ganganagar,Tonk,Udaipur;Sikkim|Gangtok,Gyalshing,Mangan,Namchi,Pakyong,Soreng;Tamil Nadu|Ariyalur,Chengalpattu,Chennai,Coimbatore,Cuddalore,Dharmapuri,Dindigul,Erode,Kallakurichi,Kanchipuram,Kanyakumari,Karur,Krishnagiri,Madurai,Mayiladuthurai,Nagapattinam,Namakkal,Nilgiris,Perambalur,Pudukkottai,Ramanathapuram,Ranipet,Salem,Sivaganga,Tenkasi,Thanjavur,Theni,Thoothukudi,Tiruchirappalli,Tirunelveli,Tirupathur,Tiruppur,Tiruvallur,Tiruvannamalai,Tiruvarur,Vellore,Viluppuram,Virudhunagar;Telangana|Adilabad,Bhadradri Kothagudem,Hanumakonda,Hyderabad,Jagtial,Jangaon,Jayashankar Bhupalpally,Jogulamba Gadwal,Kamareddy,Karimnagar,Khammam,Komaram Bheem Asifabad,Mahabubabad,Mahabubnagar,Mancherial,Medak,Medchal-Malkajgiri,Mulugu,Nagarkurnool,Nalgonda,Narayanpet,Nirmal,Nizamabad,Peddapalli,Rajanna Sircilla,Rangareddy,Sangareddy,Siddipet,Suryapet,Vikarabad,Wanaparthy,Warangal,Yadadri Bhuvanagiri;Tripura|Dhalai,Gomati,Khowai,North Tripura,Sepahijala,South Tripura,Unakoti,West Tripura;Uttar Pradesh|Agra,Aligarh,Ambedkar Nagar,Amethi,Amroha,Auraiya,Ayodhya,Azamgarh,Baghpat,Bahraich,Ballia,Balrampur,Banda,Barabanki,Bareilly,Basti,Bhadohi,Bijnor,Budaun,Bulandshahr,Chandauli,Chitrakoot,Deoria,Etah,Etawah,Farrukhabad,Fatehpur,Firozabad,Gautam Buddha Nagar,Ghaziabad,Ghazipur,Gonda,Gorakhpur,Hamirpur,Hapur,Hardoi,Hathras,Jalaun,Jaunpur,Jhansi,Kannauj,Kanpur Dehat,Kanpur Nagar,Kasganj,Kaushambi,Kushinagar,Lakhimpur Kheri,Lalitpur,Lucknow,Maharajganj,Mahoba,Mainpuri,Mathura,Mau,Meerut,Mirzapur,Moradabad,Muzaffarnagar,Pilibhit,Pratapgarh,Prayagraj,Raebareli,Rampur,Saharanpur,Sambhal,Sant Kabir Nagar,Shahjahanpur,Shamli,Shravasti,Siddharthnagar,Sitapur,Sonbhadra,Sultanpur,Unnao,Varanasi;Uttarakhand|Almora,Bageshwar,Chamoli,Champawat,Dehradun,Haridwar,Nainital,Pauri Garhwal,Pithoragarh,Rudraprayag,Tehri Garhwal,Udham Singh Nagar,Uttarkashi;West Bengal|Alipurduar,Bankura,Birbhum,Cooch Behar,Dakshin Dinajpur,Darjeeling,Hooghly,Howrah,Jalpaiguri,Jhargram,Kalimpong,Kolkata,Malda,Murshidabad,Nadia,North 24 Parganas,Paschim Bardhaman,Paschim Medinipur,Purba Bardhaman,Purba Medinipur,Purulia,South 24 Parganas,Uttar Dinajpur;Andaman and Nicobar Islands|Nicobars,North and Middle Andaman,South Andaman;Chandigarh|Chandigarh;Dadra and Nagar Haveli and Daman and Diu|Dadra and Nagar Haveli,Daman,Diu;Delhi|Central Delhi,East Delhi,New Delhi,North Delhi,North East Delhi,North West Delhi,Shahdara,South Delhi,South East Delhi,South West Delhi,West Delhi;Jammu and Kashmir|Anantnag,Bandipora,Baramulla,Budgam,Doda,Ganderbal,Jammu,Kathua,Kishtwar,Kulgam,Kupwara,Poonch,Pulwama,Rajouri,Ramban,Reasi,Samba,Shopian,Srinagar,Udhampur;Ladakh|Kargil,Leh;Lakshadweep|Lakshadweep;Puducherry|Karaikal,Mahe,Puducherry,Yanam".split(";").forEach(function (r) { var p = r.split("|"); GEO[p[0]] = p[1].split(","); });
+var STATE_LIST = Object.keys(GEO).sort();
+var ALL_DIST = [];
+STATE_LIST.forEach(function (st) { GEO[st].forEach(function (d) { if (ALL_DIST.indexOf(d) < 0) ALL_DIST.push(d); }); });
+ALL_DIST.sort();
+function matchIn(list, v) { v = v.trim().toLowerCase(); for (var i = 0; i < list.length; i++) if (list[i].toLowerCase() === v) return list[i]; return null; }
+function stateOfDistrict(d) { for (var i = 0; i < STATE_LIST.length; i++) if (GEO[STATE_LIST[i]].indexOf(d) > -1) return STATE_LIST[i]; return ""; }
+
+function combo(inp, getList, onPick) {
+    var box = document.createElement("div"); box.className = "cb-list";
+    inp.parentNode.style.position = "relative"; inp.parentNode.appendChild(box);
+    inp.setAttribute("autocomplete", "off");
+    function matches() {
+        var q = inp.value.trim().toLowerCase(), l = getList();
+        if (!q) return l;
+        var a = l.filter(function (x) { return x.toLowerCase().indexOf(q) === 0; });
+        return a.length ? a : l.filter(function (x) { return x.toLowerCase().indexOf(q) > -1; });
+    }
+    function show() {
+        var m = matches();
+        box.innerHTML = m.length ? m.map(function (x) { return '<div class="cb-opt">' + escH(x) + '</div>'; }).join("")
+                                 : '<div class="cb-opt" style="opacity:.6">No match found</div>';
+        box.classList.add("open");
+    }
+    function pick(v) { inp.value = v; box.classList.remove("open"); if (onPick) onPick(v); }
+    inp.addEventListener("focus", show);
+    inp.addEventListener("input", show);
+    inp.addEventListener("blur", function () { setTimeout(function () { box.classList.remove("open"); }, 150); });
+    inp.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") { e.preventDefault(); var m = matches(); if (box.classList.contains("open") && m.length) pick(m[0]); }
+    });
+    box.addEventListener("mousedown", function (e) {
+        var o = e.target.closest(".cb-opt"); if (!o || o.style.opacity) return;
+        e.preventDefault(); pick(o.textContent);
+    });
+}
+
+/* ---------- checkout: photo block, fees, dropdowns ---------- */
+var _renderCheckout = renderCheckout;
+renderCheckout = function () {
+    _renderCheckout();
+    var c = el("co-content");
+    c.querySelector(".co-sec h3").insertAdjacentHTML("afterend",
+        '<div class="co-photo"><div class="pf-av js-avatar"></div><div><small>Profile photo (optional)</small>' + photoButtons() + '</div></div>');
+    var box = c.querySelector(".sum-box");
+    box.querySelectorAll(".sum-row").forEach(function (r) { r.remove(); });
+    box.insertAdjacentHTML("beforeend", feeRows(calc(checkoutItems)));
+
+    var st = el("co-state"), ds = el("co-city");
+    st.previousElementSibling.textContent = "State (type to search)";
+    ds.previousElementSibling.textContent = "District (type to search)";
+    st.placeholder = "e.g. Andhra Pradesh"; ds.placeholder = "e.g. Visakhapatnam";
+    combo(st, function () { return STATE_LIST; }, function (v) {
+        if (ds.value && GEO[v].indexOf(ds.value) < 0) ds.value = "";
+    });
+    combo(ds, function () { var s2 = matchIn(STATE_LIST, st.value); return s2 ? GEO[s2] : ALL_DIST; }, function (v) {
+        if (!matchIn(STATE_LIST, st.value)) st.value = stateOfDistrict(v);
+    });
+    paintAvatars();
+};
+
+/* ---------- place order + celebration ---------- */
+var cel = document.createElement("div");
+cel.id = "celebrate";
+cel.innerHTML = '<canvas id="confetti"></canvas><div class="cel-card"><div class="cel-emoji">🎉</div><h1>Yaaahoo!</h1>' +
+    '<h2>Your order is successfully placed</h2><p id="cel-info"></p><div id="cel-first"></div>' +
+    '<div class="prof-actions"><button type="button" class="btn-alt" id="cel-view">View Order</button><button type="button" class="btn-main" id="cel-shop">Continue Shopping</button></div></div>';
+document.body.appendChild(cel);
+
+var celId = null, celRun = false;
+function confetti(n) {
+    var cv = el("confetti"), cx = cv.getContext("2d");
+    cv.width = window.innerWidth; cv.height = window.innerHeight;
+    var cols = ["#e63946", "#f4a261", "#2a9d8f", "#e9c46a", "#9b5de5", "#00bbf9", "#f15bb5", "#8ac926", "#ffffff"];
+    var ps = [], i, stop = Date.now() + 6000;
+    for (i = 0; i < n; i++) {
+        var left = i % 2 === 0;
+        ps.push({ x: left ? 0 : cv.width, y: cv.height, vx: (left ? 1 : -1) * (3 + Math.random() * 9), vy: -(12 + Math.random() * 14),
+                  w: 6 + Math.random() * 8, h: 10 + Math.random() * 10, c: cols[Math.floor(Math.random() * cols.length)], r: Math.random() * 6, vr: -0.25 + Math.random() * 0.5 });
+    }
+    celRun = true;
+    (function frame() {
+        cx.clearRect(0, 0, cv.width, cv.height);
+        var alive = false;
+        ps.forEach(function (p) {
+            p.vy += 0.25; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+            if (p.y > cv.height + 20) { if (Date.now() < stop) { p.x = Math.random() * cv.width; p.y = -20; p.vx = -1 + Math.random() * 2; p.vy = 1 + Math.random() * 3; } else return; }
+            alive = true;
+            cx.save(); cx.translate(p.x, p.y); cx.rotate(p.r); cx.fillStyle = p.c; cx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); cx.restore();
+        });
+        if (alive && celRun && cel.classList.contains("open")) requestAnimationFrame(frame);
+        else cx.clearRect(0, 0, cv.width, cv.height);
+    })();
+}
+function closeCel() { celRun = false; cel.classList.remove("open"); }
+function celebrate(o, first) {
+    celId = o.id;
+    el("cel-info").innerHTML = 'Order ID: <b>' + o.id + '</b><br>Amount paid: <b>' + money(o.total) + '</b><br>Expected delivery by <b>' + fmtDate(o.ts + 5 * 864e5) + '</b>';
+    el("cel-first").innerHTML = first ? '<div class="first-note">🎁 You got FREE delivery on your first order!</div>' : "";
+    cel.classList.add("open");
+    confetti(first ? 260 : 130);
+}
+el("cel-view").addEventListener("click", function () { var id = celId; closeCel(); goHome(); showPage("order", id); });
+el("cel-shop").addEventListener("click", function () {
+    closeCel(); goHome();
+    setTimeout(function () { var sh = el("shop"); if (sh) sh.scrollIntoView({ behavior: "smooth" }); }, 60);
+});
+
+placeOrder = function () {
+    if (!validateCheckout()) return;
+    var stN = matchIn(STATE_LIST, val("co-state"));
+    if (!stN) return fail("Please select your state from the list.", "co-state");
+    var dsN = matchIn(GEO[stN], val("co-city"));
+    if (!dsN) return fail("Please select your district from the list of " + stN + ".", "co-city");
+    var f = calc(checkoutItems);
+    var pay = document.querySelector('input[name="pay"]:checked').value;
+    var payTxt = pay === "upi" ? "UPI (" + val("co-upi") + ")" : pay === "card" ? "Card ending " + val("co-card").replace(/\s/g, "").slice(-4) : "Cash on Delivery";
+    var o = {
+        id: "PAMO" + Math.floor(10000000 + Math.random() * 89999999), mobile: user.mobile, ts: Date.now(),
+        items: checkoutItems.map(function (c) { var d = getItem(c.key); return { key: c.key, name: d.item.name, cat: d.catTitle, qty: c.qty, price: d.price, src: d.item.media[0] }; }),
+        sub: f.sub, plat: f.plat, del: f.del, total: f.total, first: f.first, pay: payTxt,
+        addr: { name: user.name, mobile: user.mobile, line: val("co-addr"), area: val("co-area"), district: dsN, state: stN, pin: val("co-pin"), type: document.querySelector('input[name="addr-type"]:checked').value }
+    };
+    orders.unshift(o); saveOrders();
+    checkoutItems.forEach(function (c) { cartRemove(c.key); });
+    checkoutItems = [];
+    celebrate(o, f.first);
+};
+
+/* ---------- profile page ---------- */
+function doLogout() {
+    user = null; wishlist = []; cart = [];
+    try { localStorage.removeItem(STORE_U); } catch (e) {}
+    goHome(); updateHeaderUser(); updateBadges(); toast("Logged out");
+}
+function renderProfilePage() {
+    if (!user) { goHome(); return; }
+    el("profile-content").innerHTML =
+    '<div class="pf-wrap"><div class="pf-head"><div class="pf-av pf-big js-avatar"></div>' +
+        '<h3>' + escH(user.name) + '</h3><div>' + photoButtons() + '</div></div>' +
+    '<div class="pf-box">' +
+        '<div class="pf-row"><b>Name</b><span>' + escH(user.name) + '</span></div>' +
+        '<div class="pf-row"><b>Email</b><span>' + escH(user.email) + '</span></div>' +
+        '<div class="pf-row"><b>Mobile</b><span>+91 ' + escH(user.mobile) + '</span></div></div>' +
+    '<div class="pf-box">' +
+        '<button type="button" class="pf-link" data-act="orders">My Orders (' + myOrders().length + ')<i>›</i></button>' +
+        '<button type="button" class="pf-link" data-act="wishlist">My Wishlist (' + wishlist.length + ')<i>›</i></button>' +
+        '<button type="button" class="pf-link" data-act="cart">My Cart (' + cart.length + ')<i>›</i></button>' +
+        '<button type="button" class="pf-link red" data-act="logout">Logout<i>›</i></button></div></div>';
+    paintAvatars();
+}
+
+/* ---------- orders ---------- */
+var STAGES = ["Order Confirmed", "Packed", "Shipped", "Out for Delivery", "Delivered"];
+function stageOf(o) { var d = (Date.now() - o.ts) / 864e5; return d >= 5 ? 4 : d >= 4 ? 3 : d >= 2 ? 2 : d >= 1 ? 1 : 0; }
+function thumb(src, alt) { return '<div class="ord-thumb">' + mediaTag(src, alt) + '</div>'; }
+
+function renderOrders() {
+    var list = myOrders();
+    el("orders-sub").textContent = list.length + (list.length === 1 ? " order" : " orders");
+    if (!list.length) {
+        el("orders-content").innerHTML = '<div class="empty-box"><h3>No orders yet</h3><p>Your orders will appear here after you place an order.</p>' +
+            '<button type="button" class="btn-main" data-act="home">Start Shopping</button></div>';
+        return;
+    }
+    el("orders-content").innerHTML = '<div class="od-wrap">' + list.map(function (o) {
+        var st = stageOf(o), it = o.items[0];
+        return '<div class="ord-card" data-act="orderopen" data-key="' + o.id + '">' + thumb(it.src, it.name) +
+            '<div class="ord-info"><div class="ord-status">' + (st === 4 ? "Delivered" : STAGES[st]) + '</div>' +
+            '<div class="ord-name">' + escH(it.name) + (o.items.length > 1 ? ' <small>+' + (o.items.length - 1) + ' more</small>' : '') + '</div>' +
+            '<div class="ord-meta">Ordered on ' + fmtDate(o.ts) + ' • ' + money(o.total) + '</div>' +
+            '<div class="ord-meta">' + (st === 4 ? 'Delivered' : 'Expected delivery by ' + fmtDate(o.ts + 5 * 864e5)) + '</div></div>' +
+            '<div class="ord-arrow">›</div></div>';
+    }).join("") + '</div>';
+}
+
+function renderOrderDetail(id) {
+    var o = orders.filter(function (x) { return x.id === id; })[0], box = el("order-content");
+    if (!o) { box.innerHTML = '<div class="empty-box"><h3>Order not found</h3></div>'; return; }
+    var st = stageOf(o), a = o.addr;
+    box.innerHTML = '<div class="od-wrap">' +
+    '<div class="od-box"><div class="od-pad"><b>Order ID:</b> ' + o.id + '<br><b>Ordered on:</b> ' + fmtDate(o.ts) + '<br><b>' + (st === 4 ? 'Delivered' : 'Expected delivery by') + ':</b> ' + fmtDate(o.ts + 5 * 864e5) + '</div></div>' +
+    '<div class="od-box"><h4>ORDER STATUS</h4><ul class="tl">' + STAGES.map(function (s, i) { return '<li class="' + (i <= st ? "done" : "") + '">' + s + '</li>'; }).join("") + '</ul></div>' +
+    '<div class="od-box"><h4>ITEMS (' + o.items.length + ')</h4>' + o.items.map(function (it) {
+        return '<div class="od-item" data-act="open" data-key="' + it.key + '">' + thumb(it.src, it.name) +
+            '<div style="flex:1"><div class="product-brand">PAMO • ' + escH(it.cat) + '</div><div class="ord-name">' + escH(it.name) + '</div><div class="ord-meta">Qty ' + it.qty + '</div></div><b>' + money(it.price * it.qty) + '</b></div>';
+    }).join("") + '</div>' +
+    '<div class="od-box"><h4>DELIVERY ADDRESS</h4><div class="od-pad"><b>' + escH(a.name) + '</b> (' + escH(a.type) + ')<br>' + escH(a.line) + ', ' + escH(a.area) + '<br>' + escH(a.district) + ', ' + escH(a.state) + ' - ' + escH(a.pin) + '<br>Phone: ' + escH(a.mobile) + '</div></div>' +
+    '<div class="od-box"><h4>PAYMENT</h4><div class="od-pad">' + escH(o.pay) + '</div></div>' +
+    '<div class="od-box"><h4>PRICE DETAILS</h4><div class="od-pad">' +
+        '<div class="sum-row"><span>Items total</span><span>' + money(o.sub) + '</span></div>' +
+        '<div class="sum-row"><span>Platform Fee</span><span>' + money(o.plat) + '</span></div>' +
+        '<div class="sum-row"><span>Delivery Charges</span>' + (o.del ? '<span>' + money(o.del) + '</span>' : '<span class="sum-free">FREE</span>') + '</div>' +
+        '<div class="sum-row total"><span>Total Paid</span><span>' + money(o.total) + '</span></div></div></div>' +
+    '<button type="button" class="btn-main" data-act="home">Continue Shopping</button></div>';
+}
+
+updateBadges();
+
+})();
+</script>
+
+<script>
+/* v5: Artisans Story slider - fast auto slide, stops while the cursor is on it */
+(function () {
+    var track = document.getElementById("as-track"), box = document.getElementById("as-slider");
+    var dots = document.querySelectorAll("#as-dots .as-dot"), n = dots.length, i = 0, timer;
+    function go(k) { i = (k + n) % n; track.style.transform = "translateX(-" + (i * 100) + "%)";
+        dots.forEach(function (d, j) { d.classList.toggle("active", j === i); }); }
+    function stop() { clearInterval(timer); }
+    function start() { stop(); timer = setInterval(function () { go(i + 1); }, 5500); }
+    document.getElementById("as-prev").addEventListener("click", function () { go(i - 1); });
+    document.getElementById("as-next").addEventListener("click", function () { go(i + 1); });
+    dots.forEach(function (d) { d.addEventListener("click", function () { go(+d.dataset.i); }); });
+    box.addEventListener("mouseenter", stop); box.addEventListener("mouseleave", start);
+    start();
+})();
+</script>
+
+<script>
+/* v6: contact form (demo - shows a confirmation, nothing is sent) */
+(function () {
+    var f = document.getElementById("ct-form"), m = document.getElementById("ct-msg");
+    f.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var n = document.getElementById("ct-name").value.trim(), em = document.getElementById("ct-email").value.trim(), t = document.getElementById("ct-text").value.trim();
+        if (!n || !t) { m.className = "ct-msg err"; m.textContent = "Please enter your name and a message."; return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { m.className = "ct-msg err"; m.textContent = "Please enter a valid email address."; return; }
+        m.className = "ct-msg ok"; m.textContent = "Thank you, " + n + ". Your message has been received.";
+        f.reset();
+    });
+})();
+</script>
+
+</body>
+</html>
